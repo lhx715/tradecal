@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 06:13:37",
-  "today": "2026-11-29",
+  "generated_at": "2026-11-30 06:54:10",
+  "today": "2026-11-30",
   "nasdaq100": [
     {
       "ticker": "AAPL",
@@ -5012,74 +5012,10 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "Nvidias Turbulent Week Exposes Bigger Risks For Markets, El-Erian Warns  Incredible Volatility",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-turbulent-week-exposes-bigger-risks-el-erian-warns/cNRPD2XR9nX?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 05:15:12 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NVDA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-stock-ai-infrastructure-names-051114255.html?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 05:11:14 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AMZN"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
-      "link": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 04:23:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AAPL",
-        "FED"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
       "ticker": "MSFT",
-      "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
-      "link": "https://www.thestreet.com/investing/bill-ackmans-microsoft-sale-hides-a-surprising-310-bet?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 03:03:00 +0000",
+      "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 23:39:03 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -5097,16 +5033,37 @@
       ]
     },
     {
+      "ticker": "META",
+      "title": "Meta Platforms (META) is Officially the #2 Stock Among Hedge Funds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-officially-2-233200335.html?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 23:32:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "META"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
       "ticker": "AMZN",
-      "title": "Jeff Bezos Just Gave Away Nearly $200 Million of Amazon Stock. He Once Told Employees Amazon Will Go Bankrupt. Heres What It Costs a 68-Year-Old With 1,000 Shares to Sell Half",
-      "link": "https://247wallst.com/investing/2026/11/28/jeff-bezos-just-gave-away-nearly-200-million-of-amazon-stock-he-once-told-employees-amazon-will-go-bankrupt-heres-what-it-costs-a-68-year-old-with-1000-shares-to-sell-half/?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 02:47:00 +0000",
+      "title": "Amazon (AMZN) is Officially the #1 Stock Among Hedge Funds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-officially-1-stock-232158334.html?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 23:21:58 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
         "AMZN"
       ],
-      "impact": "high",
+      "impact": "low",
       "ai": false,
       "impacts": [
         {
@@ -5118,62 +5075,20 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
-      "link": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 02:26:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "SPX"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
-      "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 01:22:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "NVDA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Nvidia faces a troubling new threat in four countries",
-      "link": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss",
-      "date": "Sun, 29 Nov 2026 01:03:00 +0000",
+      "ticker": "SNDK",
+      "title": "SanDisk rebounds 16%. Is the worst over?",
+      "link": "https://www.thestreet.com/investing/stocks/sndk-sandisk-stock-jumps-16-as-memory-stocks-rebound-from-the-ai-selloff-and-off-a-key-support-level?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 22:47:00 +0000",
       "sentiment": "bear",
       "keyword_score": -1.0,
       "related": [
-        "NVDA"
+        "SNDK"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
+          "ticker": "SNDK",
           "score": -1.0,
           "direction": "bear",
           "reason": "关键词规则"
@@ -5182,15 +5097,15 @@
     },
     {
       "ticker": "GOOGL",
-      "title": "Gemini Neon Predicts XRPs Price for the End of 2027",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-predicts-xrps-price-for-the-end-of-2027/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 23:07:42 +0000",
+      "title": "Gene Munster Says AI Stock Owners Will Be More Than Rewarded a Year From Now",
+      "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 22:17:16 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
         "GOOGL"
       ],
-      "impact": "low",
+      "impact": "medium",
       "ai": false,
       "impacts": [
         {
@@ -5202,20 +5117,20 @@
       ]
     },
     {
-      "ticker": "TSLA",
-      "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-      "link": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 17:33:26 +0000",
+      "ticker": "GOOGL",
+      "title": "What Amazon Is Really Buying in Its Decart Deal",
+      "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 21:50:02 +0000",
       "sentiment": "bull",
       "keyword_score": 1.0,
       "related": [
-        "TSLA"
+        "AMZN"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "TSLA",
+          "ticker": "GOOGL",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5223,20 +5138,86 @@
       ]
     },
     {
-      "ticker": "GOOGL",
-      "title": "Spelling Out Intrinsic Value Using the Alphabet",
-      "link": "https://www.fool.com/investing/2026/11/28/spelling-out-intrinsic-value-using-the-alphabet/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 17:20:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
+      "ticker": "SNDK",
+      "title": "Sandisk Just Did Its 8-for-1 Stock Split. Now Is the Time to Buy.",
+      "link": "https://www.fool.com/investing/2026/11/29/sandisk-just-did-its-8-for-1-stock-split-now-is-the-time-to-buy/?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 20:39:02 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
       "related": [
+        "SNDK"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "SNDK",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+      "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 19:17:00 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "AAPL",
+        "MSFT",
         "GOOGL"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "GOOGL",
+          "ticker": "AAPL",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Big Shorts Steve Eisman Slams CoreWeave: I Would Not Trust One Word This Management Says",
+      "link": "https://www.tikr.com/blog/big-shorts-steve-eisman-slams-coreweave-i-would-not-trust-one-word-this-management-says?ref=yahoofinance&amp;tlnk=yf-261129-3j2q42w5&amp;.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 17:50:48 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "META"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. Thats Good News for Micron",
+      "link": "https://www.tikr.com/blog/goldman-sees-memory-taking-nearly-40-of-hyperscaler-capex-in-2028-thats-good-news-for-micron?ref=yahoofinance&amp;tlnk=yf-261129-qj5hmjf3&amp;.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 17:47:39 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MU",
+        "GS"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "SNDK",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5245,9 +5226,51 @@
     },
     {
       "ticker": "META",
-      "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 17:09:36 +0000",
+      "title": "Steve Eisman: A Slowdown Could Return Hyperscalers to Positive Cash Flow by the End of 2027. Good News for Meta",
+      "link": "https://www.tikr.com/blog/steve-eisman-a-slowdown-could-return-hyperscalers-to-positive-cash-flow-by-the-end-of-2027-good-news-for-meta?ref=yahoofinance&amp;tlnk=yf-261129-pgxfvfgw&amp;.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 17:08:30 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "META"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "The Phone Company That Started Building Cars",
+      "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 15:32:49 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "GoodRx settlement claim deadline is coming up. How to file for money",
+      "link": "https://www.usatoday.com/story/money/personal-finance/income/2026/11/29/goodrx-settlement-claim-deadline-money/92955645007/?.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 13:00:52 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -5265,87 +5288,43 @@
       ]
     },
     {
-      "ticker": "AMZN",
-      "title": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
-      "link": "https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&amp;tlnk=yf-261128-mx523wcq&amp;.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 17:06:05 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "ticker": "LITE",
+      "title": "Marvells Worst November Since 2000 Is Lumentums Problem. Heres the Number That Matters",
+      "link": "https://www.tikr.com/blog/marvells-worst-november-since-2000-is-lumentums-problem-heres-the-number-that-matters?ref=yahoofinance&amp;tlnk=yf-261129-jwrwj7wg&amp;.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 12:06:00 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
       "related": [
-        "AMZN",
-        "META"
+        "LITE"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AMZN",
-          "score": 1.0,
-          "direction": "bull",
+          "ticker": "LITE",
+          "score": -1.0,
+          "direction": "bear",
           "reason": "关键词规则"
         }
       ]
     },
     {
-      "ticker": "META",
-      "title": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
-      "link": "https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&amp;tlnk=yf-261128-mx523wcq&amp;.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 17:06:05 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "AMZN",
-        "META"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-      "link": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 17:05:02 +0000",
+      "ticker": "RKLB",
+      "title": "Deutsche Bank Sees a 2030 Launch Deficit if SpaceX Keeps Starship for Itself. Thats Rocket Labs Opening",
+      "link": "https://www.tikr.com/blog/deutsche-bank-sees-a-2030-launch-deficit-if-spacex-keeps-starship-for-itself-thats-rocket-labs-opening?ref=yahoofinance&amp;tlnk=yf-261129-vqwxhw93&amp;.tsrc=rss",
+      "date": "Sun, 29 Nov 2026 11:09:47 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "AMZN"
+        "RKLB"
       ],
-      "impact": "low",
+      "impact": "high",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AMZN",
+          "ticker": "RKLB",
           "score": 0.0,
           "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Alphabet Stock Is Near a 52-Week Low. Here's Why I'd Buy the Dip.",
-      "link": "https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 16:55:02 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": 1.0,
-          "direction": "bull",
           "reason": "关键词规则"
         }
       ]
@@ -5365,133 +5344,6 @@
       "impacts": [
         {
           "ticker": "RKLB",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Elon Musks SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-      "link": "https://247wallst.com/investing/2026/11/28/elon-musks-spacex-could-fall-below-100-on-tesla-merger-former-goldman-sachs-cio-warn/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 16:01:48 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "TSLA",
-        "GS"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Tesla Full Self-Driving V15 Rollout: What the December Update Could Mean for TSLA Stock",
-      "link": "https://www.barchart.com/story/news/9044437/tesla-full-self-driving-v15-rollout-what-the-december-update-could-mean-for-tsla-stock?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 16:00:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
-      "link": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 15:55:02 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NDX"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-names-the-year-bitcoin-could-reclaim-its-126000-all-time-high/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 15:27:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Is Microsoft Office's Moat In Trouble?",
-      "link": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 15:20:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/11/28/stellantis-vs-tesla-which-automaker-giant-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 15:02:02 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5520,14 +5372,80 @@
       ]
     },
     {
-      "ticker": "MSFT",
-      "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
-      "link": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 13:08:53 +0000",
+      "ticker": "NVDA",
+      "title": "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
+      "link": "https://www.fool.com/investing/2026/11/30/jensen-huang-comeback-proves-nvidia-biggest-strength-is-also-its-biggest-risk/?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 06:35:02 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "NVDA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Jensen Huangs Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-congress-hearings-reports-from-marvell-and-salesforce-to-keep-ai-investors-busy-this-week/cNR45u1R9FG?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 06:15:00 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "INTC"
+        "NVDA",
+        "CRM"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+      "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 05:50:02 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT",
+        "META"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+      "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 05:50:02 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT",
+        "META"
       ],
       "impact": "medium",
       "ai": false,
@@ -5541,42 +5459,21 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
-      "link": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 13:00:43 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "AAPL",
-        "SPX"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Apples COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-      "link": "https://247wallst.com/investing/2026/11/28/apples-coo-has-now-filed-to-sell-39-million-of-stock-in-3-days/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 12:18:37 +0000",
+      "ticker": "GOOGL",
+      "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+      "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 05:50:02 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "AAPL"
+        "MSFT",
+        "META"
       ],
-      "impact": "low",
+      "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AAPL",
+          "ticker": "GOOGL",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5584,20 +5481,41 @@
       ]
     },
     {
-      "ticker": "META",
-      "title": "CoreWeave Can Borrow at About 7% Against Metas Contract. Its Unsecured Bonds Yield Nearly 18%",
-      "link": "https://www.tikr.com/blog/coreweave-can-borrow-at-about-7-against-metas-contract-its-unsecured-bonds-yield-nearly-18?ref=yahoofinance&amp;tlnk=yf-261128-87q8f2mq&amp;.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 11:19:11 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "ticker": "TSLA",
+      "title": "Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Vertical Integration Unlike Anything Weve Seen Before",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-shareholders-may-demand-20-054018122.html?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 05:40:18 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "META"
+        "TSLA"
       ],
-      "impact": "medium",
+      "impact": "high",
       "ai": false,
       "impacts": [
         {
-          "ticker": "META",
+          "ticker": "TSLA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Anthropics Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
+      "link": "https://www.fool.com/investing/2026/11/30/anthropic-s-unique-corporate-governance-structure-insulates-the-company-from-a-leadership-crisis-like-nvidia-had-with-jensen-huang-is-that-reason-alone-to-buy-the-stock/?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 05:20:02 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "NVDA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5606,11 +5524,11 @@
     },
     {
       "ticker": "MSFT",
-      "title": "The Best 3 Dividend-Raising Stocks to Own Until 2030",
-      "link": "https://www.fool.com/investing/2026/11/28/the-best-3-dividend-raising-stocks-to-own-until-2030/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 11:12:02 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "title": "Does NICE (TASE:NICE) Change The AI Customer Service Race With Its New Rollout?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-nice-tase-nice-change-051249790.html?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 05:12:49 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
         "MSFT"
       ],
@@ -5619,27 +5537,71 @@
       "impacts": [
         {
           "ticker": "MSFT",
-          "score": 1.0,
-          "direction": "bull",
+          "score": 0.0,
+          "direction": "neutral",
           "reason": "关键词规则"
         }
       ]
     },
     {
-      "ticker": "SNDK",
-      "title": "Is Sandisk Stock a Buy After Kioxia and Nvidia Tested Flash Drives as Extra AI Memory?",
-      "link": "https://www.fool.com/investing/2026/11/28/is-sandisk-stock-a-buy-after-kioxia-and-nvidia-tested-flash-drives-as-extra-ai-memory/?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 09:33:02 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "ticker": "TSLA",
+      "title": "Samsung takes on Tesla over a 2-hour daily household problem",
+      "link": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 03:47:00 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
       "related": [
-        "NVDA"
+        "TSLA"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "SNDK",
+          "ticker": "TSLA",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 03:32:30 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Amazon Prepares To Sell Its AI Chips To External Customers  Heres How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 03:14:19 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "NVDA",
+        "GOOGL",
+        "AMZN"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5647,20 +5609,43 @@
       ]
     },
     {
-      "ticker": "SNDK",
-      "title": "SanDisk (SNDK) Just Unleashed Another Massive Rally",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-just-unleashed-another-061428326.html?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 06:14:28 +0000",
+      "ticker": "AMZN",
+      "title": "Amazon Prepares To Sell Its AI Chips To External Customers  Heres How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 03:14:19 +0000",
       "sentiment": "bull",
       "keyword_score": 1.0,
       "related": [
-        "SNDK"
+        "NVDA",
+        "GOOGL",
+        "AMZN"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+      "link": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 02:25:02 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "TSLA"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "SNDK",
+          "ticker": "TSLA",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5668,20 +5653,107 @@
       ]
     },
     {
-      "ticker": "META",
-      "title": "AI agents are coming for big business",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-agents-coming-big-business-050014785.html?.tsrc=rss",
-      "date": "Sat, 28 Nov 2026 05:00:14 +0000",
+      "ticker": "MSFT",
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+      "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 02:20:00 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "MSFT"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldnt Take Their Eyes Off These Stocks Last Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 01:48:02 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "META"
+        "AAPL"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "META",
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "OpenAI just fired back at Apple with a serious claim",
+      "link": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 01:03:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL",
+        "MSFT"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 00:42:23 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AMZN",
+        "WMT"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Walmart, Amazon, and Target set holiday returns policies",
+      "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target?.tsrc=rss",
+      "date": "Mon, 30 Nov 2026 00:17:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AMZN",
+        "WMT"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5703,48 +5775,6 @@
       "impacts": [
         {
           "ticker": "ALAB",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "title": "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years",
-      "link": "https://finance.yahoo.com/m/86a4597f-ee47-3048-ae92-1a56fa4711e5/stock-market-today%3A-indexes.html?.tsrc=rss",
-      "date": "Fri, 27 Nov 2026 19:10:43 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "SNDK"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "SNDK",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "LITE",
-      "title": "Marvell Technology (MRVL) Could Be 58% Undervalued Following Its Penguin Solutions Tie Up",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-could-58-190952326.html?.tsrc=rss",
-      "date": "Fri, 27 Nov 2026 19:09:52 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "LITE"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "LITE",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5834,27 +5864,6 @@
           "reason": "关键词规则"
         }
       ]
-    },
-    {
-      "ticker": "RKLB",
-      "title": "Rocket Lab Secures $515 Million in Neutron Launch Orders Ahead of 2027 Debut",
-      "link": "https://finance.yahoo.com/technology/articles/rocket-lab-secures-515-million-113935296.html?.tsrc=rss",
-      "date": "Fri, 27 Nov 2026 11:39:35 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "RKLB"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "RKLB",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
     }
   ],
   "earnings_upcoming": [
@@ -5865,7 +5874,7 @@
       "period": "Q2 FY2027",
       "confidence": "confirmed",
       "note": "AI芯片霸主，财报对纳指影响最大",
-      "days_left": -95,
+      "days_left": -96,
       "soon": false
     },
     {
@@ -5875,7 +5884,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "云业务增速 + AI搜索竞争",
-      "days_left": -33,
+      "days_left": -34,
       "soon": false
     },
     {
@@ -5885,7 +5894,7 @@
       "period": "Q3 2026",
       "confidence": "confirmed",
       "note": "PE 300+，财报是生死局",
-      "days_left": -32,
+      "days_left": -33,
       "soon": false
     },
     {
@@ -5895,7 +5904,7 @@
       "period": "Q3 FY2027",
       "confidence": "estimated",
       "note": "云+AI收入是关键",
-      "days_left": -32,
+      "days_left": -33,
       "soon": false
     },
     {
@@ -5905,7 +5914,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "广告 + AI资本开支指引",
-      "days_left": -32,
+      "days_left": -33,
       "soon": false
     },
     {
@@ -5915,7 +5924,7 @@
       "period": "Q4 FY2026",
       "confidence": "estimated",
       "note": "iPhone销量 + 服务收入",
-      "days_left": -31,
+      "days_left": -32,
       "soon": false
     },
     {
@@ -5925,7 +5934,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "AWS增速 + 零售利润率",
-      "days_left": -31,
+      "days_left": -32,
       "soon": false
     }
   ],
@@ -5936,7 +5945,7 @@
       "impact": "high",
       "beijing_time": "20:30",
       "note": "",
-      "days_left": 5,
+      "days_left": 4,
       "soon": false
     },
     {
@@ -5945,7 +5954,7 @@
       "impact": "high",
       "beijing_time": "12-10 03:00",
       "note": "年末会议 + 点阵图",
-      "days_left": 9,
+      "days_left": 8,
       "soon": false
     },
     {
@@ -5954,7 +5963,7 @@
       "impact": "high",
       "beijing_time": "20:30",
       "note": "",
-      "days_left": 11,
+      "days_left": 10,
       "soon": false
     }
   ],
