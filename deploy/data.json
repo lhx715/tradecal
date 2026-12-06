@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05 06:38:25",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-06 06:24:52",
+  "today": "2026-12-06",
   "nasdaq100": [
     {
       "ticker": "AAPL",
@@ -4844,10 +4844,95 @@
   ],
   "news": [
     {
+      "ticker": "TSLA",
+      "title": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
+      "link": "https://www.fool.com/investing/2026/12/05/tesla-stock-climbed-about-23-from-nov-20-to-dec-3-here-s-the-price-at-which-i-think-it-s-a-buy/?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 04:37:01 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-buy-tesla-gary-black-043006436.html?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 04:30:06 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
       "ticker": "NVDA",
-      "title": "Jensen Huang Says He Communicates With Trump, Howard Lutnick As His Two Primary White House Contacts",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-communicates-with-trump-howard-lutnick/cN5Ju9BR9sA?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 06:35:06 +0000",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 03:47:20 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "NVDA",
+        "SPX"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-has-tesla-and-spacex-investors-facing-a-big-decision?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 03:17:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "It Would Be Precisely the Wrong Person Today, Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
+      "link": "https://247wallst.com/investing/2026/12/05/it-would-be-precisely-the-wrong-person-today-jensen-huang-just-sent-nvidia-shareholders-a-message-about-who-runs-the-company-after-him-the-stock-lost-more-than-1-trillion-while-he-was-gone/?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 03:13:00 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -4858,6 +4943,649 @@
       "impacts": [
         {
           "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
+      "link": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 02:47:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Bank of America delivers a clear 2027 message on Amazon stock",
+      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 02:37:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AMZN",
+        "BAC"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 02:03:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL",
+        "MSFT",
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 02:03:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL",
+        "MSFT",
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 02:03:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL",
+        "MSFT",
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 02:03:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL",
+        "MSFT",
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+      "link": "https://finance.yahoo.com/technology/articles/tesla-said-little-spacex-merger-013006591.html?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 01:30:06 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "link": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 00:50:02 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "SPX"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Constellations Google Deal Is Large. The First Added Power Is Still Years Away",
+      "link": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 00:45:10 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Elon Musks Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
+      "link": "https://www.tikr.com/blog/elon-musks-tesla-stake-has-lost-56-billion-since-last-december-pledged-shares-fell-to-207-million-from-236-million?ref=yahoofinance&amp;tlnk=yf-261205-43h5m3c2&amp;.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 00:20:31 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Musk Says Demand Exceeds Production Right Now at Tesla. Europes November Numbers Back Him",
+      "link": "https://www.tikr.com/blog/musk-says-demand-exceeds-production-right-now-at-tesla-europes-november-numbers-back-him?ref=yahoofinance&amp;tlnk=yf-261205-f7wxv5x4&amp;.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 00:20:28 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
+      "date": "Sun, 06 Dec 2026 00:20:02 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 23:40:01 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA",
+        "AMZN"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 23:35:53 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "AMZN"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
+      "link": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 23:17:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "META",
+        "SPX"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 21:08:29 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 20:19:47 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA",
+        "MSFT"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "What Apple Shareholders Got Right",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 20:09:51 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "title": "Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss",
+      "link": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-draws-fresh-200833394.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 20:08:33 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "AMZN",
+        "ARM"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "ARM",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Billionaire Duan Yongpings H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
+      "link": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 20:01:32 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "title": "Is Arm Holdings (ARM) Stock Rich Or Reasonable On Sales?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-stock-rich-190723899.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 19:07:23 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "ARM"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "ARM",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip.",
+      "link": "https://www.fool.com/investing/2026/12/05/meta-platforms-has-been-dead-money-this-year-here-s-why-you-should-buy-the-dip/?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 18:50:02 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "META"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Siri, Buy Me an iPhone: What Apples Bet on AI Commerce Means for AAPL Stock",
+      "link": "https://www.barchart.com/story/news/9157524/siri-buy-me-an-iphone-what-apples-bet-on-ai-commerce-means-for-aapl-stock?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 18:30:02 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "AAPL"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "title": "Coinbase Sinks 15% in a Week to a 52-Week Low, but Its CEO Says No Immediate Threat. Time to Buy?",
+      "link": "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy?ref=yahoofinance&amp;tlnk=yf-261205-qx53hcc8&amp;.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 14:35:52 +0000",
+      "sentiment": "bear",
+      "keyword_score": -0.33,
+      "related": [
+        "MSTR"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSTR",
+          "score": -0.33,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "title": "CoreWeaves $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings",
+      "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-132-5-billion-backlog-130026215.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 13:00:26 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "CRWV"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWV",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Metas Muse Puts Britains Banks on the Offensive Over AI Agents",
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-muse-puts-britain-banks-121500921.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 12:15:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "META"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "title": "CoreWeave Sees Under $5 Billion in New Capital Needed for 2027 Backlog as AI Prices Rise",
+      "link": "https://www.marketbeat.com/instant-alerts/event-coreweave-sees-under-5-billion-in-new-capital-needed-for-2027-backlog-as-ai-prices-rise-2026-12-05/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 12:12:09 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "CRWV"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWV",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "CoreWeave (CRWV) Lands Meta Backed Loan As Investors Ask If The Stock Is Already Priced In",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 10:20:55 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "META"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "title": "CoreWeave (CRWV) Lands Meta Backed Loan As Investors Ask If The Stock Is Already Priced In",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 10:20:55 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "META"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWV",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "title": "Senator Mark Warner Calls Nvidia the Central Bank of AI Finance. Heres What It Has Guaranteed",
+      "link": "https://www.tikr.com/blog/senator-mark-warner-calls-nvidia-the-central-bank-of-ai-finance-heres-what-it-has-guaranteed?ref=yahoofinance&amp;tlnk=yf-261205-6vj5mj3w&amp;.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 10:05:27 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWV",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -4886,105 +5614,21 @@
       ]
     },
     {
-      "ticker": "MSFT",
-      "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
-      "link": "https://www.fool.com/investing/2026/12/05/adobe-and-microsoft-both-have-to-answer-anthropic-only-1-looks-well-protected-to-me/?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 06:13:02 +0000",
+      "ticker": "ARM",
+      "title": "Arm Is the Real Loser in OpenAIs Revenue Stall. SoftBank Has Pledged 72% of Arm",
+      "link": "https://www.tikr.com/blog/arm-is-the-real-loser-in-openais-revenue-stall-softbank-has-pledged-72-of-arm?ref=yahoofinance&amp;tlnk=yf-261205-w5gf2mq8&amp;.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 05:32:42 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
         "MSFT",
-        "ADBE"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Musks Terafab Could Need 100 EUV Machines. ASML Sees It as Too Ambitious. Heres the Upside if It Isnt",
-      "link": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&amp;tlnk=yf-261205-whp4fx3p&amp;.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 05:19:44 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Jensen Huang Reveals Nvidias New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-nvidia-chip-tracking-tech-china-smuggling-concerns/cN5JANKR9sp?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 04:55:39 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NVDA"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-041321943.html?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 04:13:21 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NVDA"
+        "ARM"
       ],
       "impact": "high",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks  But Loads Up On This Biotech Company Working On CRISPR Tech",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 03:59:12 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AMZN"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
+          "ticker": "ARM",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -4992,20 +5636,20 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 03:14:35 +0000",
+      "ticker": "NBIS",
+      "title": "Vineland Residents Sued Over 62 Gas Generators. Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
+      "link": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&amp;tlnk=yf-261205-7wj456q2&amp;.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 03:24:51 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA"
+        "MSFT"
       ],
-      "impact": "medium",
+      "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
+          "ticker": "NBIS",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5034,69 +5678,6 @@
       ]
     },
     {
-      "ticker": "META",
-      "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
-      "link": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 02:37:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "META"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
-      "link": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 02:37:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "CRWV"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "CoreWeave (CRWV) Faces Wall Street Reality Check",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-faces-wall-street-014720736.html?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 01:47:20 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "SPX"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
       "ticker": "NBIS",
       "title": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
       "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-losing-big-012826309.html?.tsrc=rss",
@@ -5118,85 +5699,22 @@
       ]
     },
     {
-      "ticker": "AMZN",
-      "title": "Why Amazon fits this portfolio manager's defensive strategy",
-      "link": "https://www.thestreet.com/investing/why-amazon-and-ferguson-fit-this-portfolio-managers-defensive-strategy?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 01:25:19 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
+      "ticker": "MSTR",
+      "title": "Michael Saylor Calls the Encryption Scare Guerrilla Marketing for Cloudflare. Its Stock Jumped 12% Anyway",
+      "link": "https://www.tikr.com/blog/michael-saylor-calls-the-encryption-scare-guerrilla-marketing-for-cloudflare-its-stock-jumped-12-anyway?ref=yahoofinance&amp;tlnk=yf-261205-fq7q542g&amp;.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 01:27:47 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
       "related": [
-        "AMZN"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
-      "link": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 01:11:34 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Google reveals major deadline amid quantum risks",
-      "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 01:00:00 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
-      "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 00:42:01 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AAPL"
+        "MSTR"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AAPL",
-          "score": 0.0,
-          "direction": "neutral",
+          "ticker": "MSTR",
+          "score": 1.0,
+          "direction": "bull",
           "reason": "关键词规则"
         }
       ]
@@ -5223,27 +5741,6 @@
       ]
     },
     {
-      "ticker": "TSLA",
-      "title": "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check.",
-      "link": "https://www.fool.com/investing/2026/12/04/a-spacex-deal-could-reward-tesla-shareholders-here-s-what-to-check/?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 00:15:28 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
       "ticker": "NBIS",
       "title": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
       "link": "https://www.marketbeat.com/instant-alerts/event-nebius-group-maps-out-financing-for-45-billion-ai-buildout-and-1-gigawatt-expansion-2026-12-04/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
@@ -5260,258 +5757,6 @@
           "ticker": "NBIS",
           "score": 0.0,
           "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Standard Chartered revises Bitcoin price targets on AI threats",
-      "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 00:06:51 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html?.tsrc=rss",
-      "date": "Sat, 05 Dec 2026 00:00:00 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSTR"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSTR",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Elon Musks Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report",
-      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-scraps-ai4-233005719.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 23:30:05 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Warren Buffett: How He Did It",
-      "link": "https://finance.yahoo.com/m/77cb51a3-c2dc-3788-b534-0006350f94b0/warren-buffett%3A-how-he-did-it.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:54:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "title": "Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says Theres No Credible Quantum Computer",
-      "link": "https://www.tikr.com/blog/strategy-sinks-9-as-bitcoin-hits-28-month-low-on-quantum-fears-saylor-says-theres-no-credible-quantum-computer?ref=yahoofinance&amp;tlnk=yf-261204-9gp2mqp9&amp;.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:50:44 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSTR"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSTR",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "We Found a Use for AI: SEC Filings",
-      "link": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai%3A-sec.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:50:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-      "link": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:35:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "FED"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-      "link": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:35:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "FED"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-      "link": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:35:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "FED"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-      "link": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:17:46 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "OpenAI's miss exposes the AI trade's concentration problem",
-      "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:11:48 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "OpenAI's miss exposes the AI trade's concentration problem",
-      "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 22:11:48 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": -1.0,
-          "direction": "bear",
           "reason": "关键词规则"
         }
       ]
@@ -5559,221 +5804,6 @@
       ]
     },
     {
-      "ticker": "MSFT",
-      "title": "Microsofts (MSFT) Cloud Momentum Appears Priced In for 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 21:16:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
-      "link": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 20:16:19 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "AAPL",
-        "META"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
-      "link": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 20:16:19 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "AAPL",
-        "META"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Could Meta Take On the iPhone? Its CTO Says Hed Consider a Phone-Like Device",
-      "link": "https://247wallst.com/investing/2026/12/04/could-meta-take-on-the-iphone-its-cto-says-hed-consider-a-phone-like-device/?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 19:22:06 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AAPL",
-        "META"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Is Meta Platforms (META) Reasonable After Its Multibillion AI Push?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-reasonable-multibillion-191536080.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 19:15:36 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "META"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Three money managers who won't touch crypto, and one who will",
-      "link": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 18:52:05 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AAPL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "title": "Nebius Stocks Tumble 11.89% as Neocloud Selloff Deepens on OpenAI Report",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-stocks-tumble-11-89-183558730.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 18:35:58 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NBIS",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "title": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers",
-      "link": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-tumble-9-183452347.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 18:34:52 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSFT",
-        "ARM"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "ARM",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "CoreWeave Stocks Tumble 10.78% as OpenAI Report Tests a $132.5 Billion Backlog",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-tumble-10-78-183131189.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 18:31:31 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "title": "Arm Sinks 9% as OpenAIs Revenue Stalls Near $50 Billion, Nearly 20% Below Target",
-      "link": "https://www.tikr.com/blog/arm-sinks-9-as-openais-revenue-stalls-near-50-billion-nearly-20-below-target?ref=yahoofinance&amp;tlnk=yf-261204-mwhp4hff&amp;.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 17:13:41 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSFT",
-        "ARM"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "ARM",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
       "ticker": "FTNT",
       "title": "Why Cybersecurity Stocks Surged Thursday, and Why the Premium May Be Worth It",
       "link": "https://www.fool.com/investing/2026/12/04/why-cybersecurity-stocks-surged-thursday-and-why-the-premium-may-be-worth-it/?.tsrc=rss",
@@ -5788,27 +5818,6 @@
       "impacts": [
         {
           "ticker": "FTNT",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "title": "Short Seller Hunterbrook Is Betting Against Arm Stock",
-      "link": "https://247wallst.com/investing/2026/12/04/short-seller-hunterbrook-is-betting-against-arm-stock/?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 15:48:34 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "ARM"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "ARM",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5866,7 +5875,7 @@
       "period": "Q2 FY2027",
       "confidence": "confirmed",
       "note": "AI芯片霸主，财报对纳指影响最大",
-      "days_left": -101,
+      "days_left": -102,
       "soon": false
     },
     {
@@ -5876,7 +5885,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "云业务增速 + AI搜索竞争",
-      "days_left": -39,
+      "days_left": -40,
       "soon": false
     },
     {
@@ -5886,7 +5895,7 @@
       "period": "Q3 2026",
       "confidence": "confirmed",
       "note": "PE 300+，财报是生死局",
-      "days_left": -38,
+      "days_left": -39,
       "soon": false
     },
     {
@@ -5896,7 +5905,7 @@
       "period": "Q3 FY2027",
       "confidence": "estimated",
       "note": "云+AI收入是关键",
-      "days_left": -38,
+      "days_left": -39,
       "soon": false
     },
     {
@@ -5906,7 +5915,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "广告 + AI资本开支指引",
-      "days_left": -38,
+      "days_left": -39,
       "soon": false
     },
     {
@@ -5916,7 +5925,7 @@
       "period": "Q4 FY2026",
       "confidence": "estimated",
       "note": "iPhone销量 + 服务收入",
-      "days_left": -37,
+      "days_left": -38,
       "soon": false
     },
     {
@@ -5926,27 +5935,18 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "AWS增速 + 零售利润率",
-      "days_left": -37,
+      "days_left": -38,
       "soon": false
     }
   ],
   "macro_upcoming": [
-    {
-      "date": "2026-12-04",
-      "event": "非农就业数据",
-      "impact": "high",
-      "beijing_time": "20:30",
-      "note": "",
-      "days_left": -1,
-      "soon": false
-    },
     {
       "date": "2026-12-08",
       "event": "FOMC 利率决议",
       "impact": "high",
       "beijing_time": "12-10 03:00",
       "note": "年末会议 + 点阵图",
-      "days_left": 3,
+      "days_left": 2,
       "soon": true
     },
     {
@@ -5955,7 +5955,7 @@
       "impact": "high",
       "beijing_time": "20:30",
       "note": "",
-      "days_left": 5,
+      "days_left": 4,
       "soon": false
     }
   ],
