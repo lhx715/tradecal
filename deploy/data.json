@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13 12:14:04",
-  "today": "2026-12-13",
+  "generated_at": "2026-12-14 13:01:44",
+  "today": "2026-12-14",
   "nasdaq100": [
     {
       "ticker": "AAPL",
       "name": "Apple Inc. Common Stock",
       "sector": "",
-      "price": 338.45,
-      "change_pct": -0.87,
+      "price": 339.725,
+      "change_pct": 0.32,
       "market_cap": "4,918,416,997,900",
       "cn_name": "苹果"
     },
@@ -15,8 +15,8 @@
       "ticker": "AMAT",
       "name": "Applied Materials, Inc. Common Stock",
       "sector": "",
-      "price": 310.21,
-      "change_pct": 4.48,
+      "price": 309.5,
+      "change_pct": -0.12,
       "market_cap": "246,181,862,793",
       "cn_name": "应用材料"
     },
@@ -24,8 +24,8 @@
       "ticker": "AMGN",
       "name": "Amgen Inc. Common Stock",
       "sector": "",
-      "price": 472.12,
-      "change_pct": 0.1,
+      "price": 470.64,
+      "change_pct": -0.36,
       "market_cap": "255,375,132,659",
       "cn_name": "安进"
     },
@@ -33,8 +33,8 @@
       "ticker": "CMCSA",
       "name": "Comcast Corporation Class A Common Stock",
       "sector": "",
-      "price": 26.37,
-      "change_pct": 0.34,
+      "price": 26.5,
+      "change_pct": 0.45,
       "market_cap": "93,640,037,054",
       "cn_name": "康卡斯特"
     },
@@ -42,8 +42,8 @@
       "ticker": "INTC",
       "name": "Intel Corporation Common Stock",
       "sector": "",
-      "price": 54.635,
-      "change_pct": 2.54,
+      "price": 54.5,
+      "change_pct": -0.27,
       "market_cap": "290,385,025,000",
       "cn_name": "英特尔"
     },
@@ -51,8 +51,8 @@
       "ticker": "KLAC",
       "name": "KLA Corporation Common Stock",
       "sector": "",
-      "price": 141.97,
-      "change_pct": 4.2,
+      "price": 142.3,
+      "change_pct": 0.14,
       "market_cap": "184,981,576,897",
       "cn_name": "科磊"
     },
@@ -61,7 +61,7 @@
       "name": "PACCAR Inc. Common Stock",
       "sector": "",
       "price": 107.06,
-      "change_pct": 0.29,
+      "change_pct": null,
       "market_cap": "56,367,660,523",
       "cn_name": "帕卡"
     },
@@ -69,8 +69,8 @@
       "ticker": "CTAS",
       "name": "Cintas Corporation Common Stock",
       "sector": "",
-      "price": 223.01,
-      "change_pct": 1.23,
+      "price": 224.0,
+      "change_pct": 0.41,
       "market_cap": "88,551,716,490",
       "cn_name": "信达思"
     },
@@ -78,8 +78,8 @@
       "ticker": "PAYX",
       "name": "Paychex, Inc. Common Stock",
       "sector": "",
-      "price": 110.59,
-      "change_pct": -1.85,
+      "price": 111.12,
+      "change_pct": 0.45,
       "market_cap": "39,367,880,509",
       "cn_name": "沛齐"
     },
@@ -87,8 +87,8 @@
       "ticker": "LRCX",
       "name": "Lam Research Corporation Common Stock",
       "sector": "",
-      "price": 181.98,
-      "change_pct": 2.31,
+      "price": 181.84,
+      "change_pct": -0.17,
       "market_cap": "227,324,138,580",
       "cn_name": "泛林集团"
     },
@@ -96,8 +96,8 @@
       "ticker": "ADSK",
       "name": "Autodesk, Inc. Common Stock",
       "sector": "",
-      "price": 229.35,
-      "change_pct": -0.69,
+      "price": 229.44,
+      "change_pct": null,
       "market_cap": "47,704,800,000",
       "cn_name": "欧特克"
     },
@@ -105,8 +105,8 @@
       "ticker": "ROST",
       "name": "Ross Stores, Inc. Common Stock",
       "sector": "",
-      "price": 190.29,
-      "change_pct": 0.17,
+      "price": 191.03,
+      "change_pct": 0.37,
       "market_cap": "60,520,180,402",
       "cn_name": "罗斯百货有限公司"
     },
@@ -114,8 +114,8 @@
       "ticker": "MNST",
       "name": "Monster Beverage Corporation",
       "sector": "",
-      "price": 42.72,
-      "change_pct": -0.23,
+      "price": 42.91,
+      "change_pct": 0.4,
       "market_cap": "83,624,909,308",
       "cn_name": "怪物饮料"
     },
@@ -123,8 +123,8 @@
       "ticker": "MSFT",
       "name": "Microsoft Corporation Common Stock",
       "sector": "",
-      "price": 439.86,
-      "change_pct": -0.39,
+      "price": 438.99,
+      "change_pct": -0.21,
       "market_cap": "3,266,485,935,643",
       "cn_name": "微软"
     },
@@ -132,8 +132,8 @@
       "ticker": "ADBE",
       "name": "Adobe Inc. Common Stock",
       "sector": "",
-      "price": 207.89,
-      "change_pct": 1.9,
+      "price": 208.1187,
+      "change_pct": 0.11,
       "market_cap": "80,910,788,000",
       "cn_name": "Adobe"
     },
@@ -142,7 +142,7 @@
       "name": "Fastenal Company Common Stock",
       "sector": "",
       "price": 52.41,
-      "change_pct": 1.39,
+      "change_pct": null,
       "market_cap": "60,130,070,986",
       "cn_name": "快扣"
     },
@@ -150,8 +150,8 @@
       "ticker": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "sector": "",
-      "price": 117.59,
-      "change_pct": 1.3,
+      "price": 118.2172,
+      "change_pct": 0.54,
       "market_cap": "463,592,481,957",
       "cn_name": "思科"
     },
@@ -159,8 +159,8 @@
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals, Inc. Common Stock",
       "sector": "",
-      "price": 1040.96,
-      "change_pct": 0.52,
+      "price": 1044.9,
+      "change_pct": 0.36,
       "market_cap": "107,685,083,305",
       "cn_name": "再生元制药"
     },
@@ -168,8 +168,8 @@
       "ticker": "IDXX",
       "name": "IDEXX Laboratories, Inc. Common Stock",
       "sector": "",
-      "price": 710.2,
-      "change_pct": 0.37,
+      "price": 696.38,
+      "change_pct": -2.0,
       "market_cap": "55,954,005,403",
       "cn_name": "IDEXX实验室"
     },
@@ -177,8 +177,8 @@
       "ticker": "VRTX",
       "name": "Vertex Pharmaceuticals Incorporated Common Stock",
       "sector": "",
-      "price": 521.37,
-      "change_pct": -0.61,
+      "price": 523.61,
+      "change_pct": 0.43,
       "market_cap": "132,186,937,093",
       "cn_name": "福泰制药"
     },
@@ -186,8 +186,8 @@
       "ticker": "ODFL",
       "name": "Old Dominion Freight Line, Inc. Common Stock",
       "sector": "",
-      "price": 169.09,
-      "change_pct": 0.2,
+      "price": 170.9,
+      "change_pct": 1.05,
       "market_cap": "34,839,284,324",
       "cn_name": "Old Dominion Freight Line"
     },
@@ -195,8 +195,8 @@
       "ticker": "QCOM",
       "name": "QUALCOMM Incorporated Common Stock",
       "sector": "",
-      "price": 155.66,
-      "change_pct": 2.43,
+      "price": 155.5752,
+      "change_pct": -0.05,
       "market_cap": "166,556,200,000",
       "cn_name": "高通"
     },
@@ -204,8 +204,8 @@
       "ticker": "GILD",
       "name": "Gilead Sciences, Inc. Common Stock",
       "sector": "",
-      "price": 166.21,
-      "change_pct": -1.88,
+      "price": 165.9588,
+      "change_pct": -0.16,
       "market_cap": "206,156,681,033",
       "cn_name": "吉利德"
     },
@@ -213,8 +213,8 @@
       "ticker": "SNPS",
       "name": "Synopsys, Inc. Common Stock",
       "sector": "",
-      "price": 435.11,
-      "change_pct": -1.64,
+      "price": 432.09,
+      "change_pct": -0.67,
       "market_cap": "83,383,021,041",
       "cn_name": "新思科技"
     },
@@ -222,8 +222,8 @@
       "ticker": "SBUX",
       "name": "Starbucks Corporation Common Stock",
       "sector": "",
-      "price": 102.75,
-      "change_pct": -1.38,
+      "price": 103.05,
+      "change_pct": 0.28,
       "market_cap": "117,145,275,000",
       "cn_name": "星巴克"
     },
@@ -231,8 +231,8 @@
       "ticker": "INTU",
       "name": "Intuit Inc. Common Stock",
       "sector": "",
-      "price": 277.49,
-      "change_pct": -0.65,
+      "price": 279.6,
+      "change_pct": 0.76,
       "market_cap": "73,261,522,350",
       "cn_name": "财捷"
     },
@@ -240,17 +240,17 @@
       "ticker": "MCHP",
       "name": "Microchip Technology Incorporated Common Stock",
       "sector": "",
-      "price": 59.47,
-      "change_pct": 3.97,
-      "market_cap": "32,364,979,098",
+      "price": 59.4,
+      "change_pct": -0.17,
+      "market_cap": "32,647,975,384",
       "cn_name": "微芯科技"
     },
     {
       "ticker": "ORLY",
       "name": "O'Reilly Automotive, Inc. Common Stock",
       "sector": "",
-      "price": 90.6,
-      "change_pct": -0.38,
+      "price": 90.59,
+      "change_pct": null,
       "market_cap": "72,665,615,210",
       "cn_name": "奥莱利"
     },
@@ -258,8 +258,8 @@
       "ticker": "COST",
       "name": "Costco Wholesale Corporation Common Stock",
       "sector": "",
-      "price": 1048.15,
-      "change_pct": -1.7,
+      "price": 1046.77,
+      "change_pct": -0.2,
       "market_cap": "465,181,553,041",
       "cn_name": "开市客"
     },
@@ -267,8 +267,8 @@
       "ticker": "CPRT",
       "name": "Copart, Inc. (DE) Common Stock",
       "sector": "",
-      "price": 32.0,
-      "change_pct": 0.16,
+      "price": 32.22,
+      "change_pct": 0.62,
       "market_cap": "27,912,398,080",
       "cn_name": "科帕特"
     },
@@ -276,8 +276,8 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V. New York Registry Shares",
       "sector": "",
-      "price": 1313.43,
-      "change_pct": 5.33,
+      "price": 1318.31,
+      "change_pct": 0.4,
       "market_cap": "506,219,123,741",
       "cn_name": "阿斯麦"
     },
@@ -285,8 +285,8 @@
       "ticker": "TTWO",
       "name": "Take-Two Interactive Software, Inc. Common Stock",
       "sector": "",
-      "price": 231.93,
-      "change_pct": 2.71,
+      "price": 229.99,
+      "change_pct": -0.85,
       "market_cap": "43,420,424,272",
       "cn_name": "TTWO"
     },
@@ -294,8 +294,8 @@
       "ticker": "AMZN",
       "name": "Amazon.com, Inc. Common Stock",
       "sector": "",
-      "price": 252.22,
-      "change_pct": 0.93,
+      "price": 253.3012,
+      "change_pct": 0.36,
       "market_cap": "2,727,289,743,539",
       "cn_name": "亚马逊"
     },
@@ -303,8 +303,8 @@
       "ticker": "MSTR",
       "name": "Strategy Inc Common Stock Class A",
       "sector": "",
-      "price": 60.17,
-      "change_pct": -6.47,
+      "price": 60.3869,
+      "change_pct": 0.38,
       "market_cap": "25,413,076,703",
       "cn_name": "MSTR"
     },
@@ -312,8 +312,8 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corporation Common Stock",
       "sector": "",
-      "price": 127.41,
-      "change_pct": 1.47,
+      "price": 127.32,
+      "change_pct": -0.16,
       "market_cap": "3,057,840,000,000",
       "cn_name": "英伟达"
     },
@@ -321,8 +321,8 @@
       "ticker": "BKNG",
       "name": "Booking Holdings Inc. Common Stock",
       "sector": "",
-      "price": 155.39,
-      "change_pct": 2.8,
+      "price": 156.0,
+      "change_pct": 0.34,
       "market_cap": "115,563,738,325",
       "cn_name": "缤客"
     },
@@ -330,8 +330,8 @@
       "ticker": "ISRG",
       "name": "Intuitive Surgical, Inc. Common Stock",
       "sector": "",
-      "price": 402.56,
-      "change_pct": 1.75,
+      "price": 403.6367,
+      "change_pct": 0.24,
       "market_cap": "139,544,895,118",
       "cn_name": "直觉外科"
     },
@@ -339,8 +339,8 @@
       "ticker": "MRVL",
       "name": "Marvell Technology, Inc. Common Stock",
       "sector": "",
-      "price": 149.06,
-      "change_pct": 2.68,
+      "price": 151.816,
+      "change_pct": 1.99,
       "market_cap": "130,903,335,145",
       "cn_name": "迈威尔科技"
     },
@@ -348,8 +348,8 @@
       "ticker": "ADI",
       "name": "Analog Devices, Inc. Common Stock",
       "sector": "",
-      "price": 338.82,
-      "change_pct": 3.33,
+      "price": 338.61,
+      "change_pct": null,
       "market_cap": "163,540,422,253",
       "cn_name": "亚德诺"
     },
@@ -357,8 +357,8 @@
       "ticker": "AEP",
       "name": "American Electric Power Company, Inc. Common Stock",
       "sector": "",
-      "price": 121.15,
-      "change_pct": -2.35,
+      "price": 121.55,
+      "change_pct": 0.31,
       "market_cap": "65,969,364,880",
       "cn_name": "美国电力"
     },
@@ -366,8 +366,8 @@
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc. Common Stock",
       "sector": "",
-      "price": 420.4,
-      "change_pct": 3.18,
+      "price": 420.056,
+      "change_pct": -0.05,
       "market_cap": "696,315,880,784",
       "cn_name": "超威半导体"
     },
@@ -375,8 +375,8 @@
       "ticker": "ADP",
       "name": "Automatic Data Processing, Inc. Common Stock",
       "sector": "",
-      "price": 311.26,
-      "change_pct": -1.02,
+      "price": 311.3,
+      "change_pct": null,
       "market_cap": "122,872,820,804",
       "cn_name": "自动数据处理"
     },
@@ -384,8 +384,8 @@
       "ticker": "CDNS",
       "name": "Cadence Design Systems, Inc. Common Stock",
       "sector": "",
-      "price": 300.12,
-      "change_pct": 0.94,
+      "price": 299.0,
+      "change_pct": -0.43,
       "market_cap": "82,346,625,480",
       "cn_name": "铿腾电子"
     },
@@ -393,8 +393,8 @@
       "ticker": "CSX",
       "name": "CSX Corporation Common Stock",
       "sector": "",
-      "price": 48.34,
-      "change_pct": 0.27,
+      "price": 49.0,
+      "change_pct": 1.3,
       "market_cap": "89,109,869,471",
       "cn_name": "CSX运输"
     },
@@ -402,8 +402,8 @@
       "ticker": "HON",
       "name": "Honeywell International Inc. Common Stock",
       "sector": "",
-      "price": 227.76,
-      "change_pct": 0.26,
+      "price": 229.12,
+      "change_pct": 0.6,
       "market_cap": "72,281,576,060",
       "cn_name": "霍尼韦尔"
     },
@@ -411,8 +411,8 @@
       "ticker": "MAR",
       "name": "Marriott International Class A Common Stock",
       "sector": "",
-      "price": 417.7,
-      "change_pct": -0.85,
+      "price": 417.82,
+      "change_pct": null,
       "market_cap": "107,559,586,627",
       "cn_name": "万豪"
     },
@@ -420,8 +420,8 @@
       "ticker": "MU",
       "name": "Micron Technology, Inc. Common Stock",
       "sector": "",
-      "price": 756.45,
-      "change_pct": 6.58,
+      "price": 768.7756,
+      "change_pct": 1.59,
       "market_cap": "856,867,949,279",
       "cn_name": "美光"
     },
@@ -429,8 +429,8 @@
       "ticker": "XEL",
       "name": "Xcel Energy Inc. Common Stock",
       "sector": "",
-      "price": 75.5,
-      "change_pct": -3.08,
+      "price": 75.82,
+      "change_pct": 0.41,
       "market_cap": "48,461,520,824",
       "cn_name": "卓越能源"
     },
@@ -438,8 +438,8 @@
       "ticker": "EXC",
       "name": "Exelon Corporation Common Stock",
       "sector": "",
-      "price": 43.59,
-      "change_pct": -1.91,
+      "price": 43.6,
+      "change_pct": null,
       "market_cap": "45,111,146,543",
       "cn_name": "爱克斯龙"
     },
@@ -447,8 +447,8 @@
       "ticker": "PEP",
       "name": "PepsiCo, Inc. Common Stock",
       "sector": "",
-      "price": 133.96,
-      "change_pct": -0.16,
+      "price": 134.5,
+      "change_pct": 0.4,
       "market_cap": "184,657,987,194",
       "cn_name": "百事可乐"
     },
@@ -456,8 +456,8 @@
       "ticker": "ROP",
       "name": "Roper Technologies, Inc. Common Stock",
       "sector": "",
-      "price": 467.35,
-      "change_pct": -1.1,
+      "price": 465.0,
+      "change_pct": -0.53,
       "market_cap": "46,284,675,093",
       "cn_name": "儒博实业"
     },
@@ -465,8 +465,8 @@
       "ticker": "TER",
       "name": "Teradyne, Inc. Common Stock",
       "sector": "",
-      "price": 225.92,
-      "change_pct": 6.85,
+      "price": 225.6444,
+      "change_pct": -0.06,
       "market_cap": "35,271,703,746",
       "cn_name": "泰瑞达"
     },
@@ -474,8 +474,8 @@
       "ticker": "TXN",
       "name": "Texas Instruments Incorporated Common Stock",
       "sector": "",
-      "price": 275.54,
-      "change_pct": 2.13,
+      "price": 274.33,
+      "change_pct": -0.55,
       "market_cap": "251,780,272,871",
       "cn_name": "德州仪器"
     },
@@ -483,8 +483,8 @@
       "ticker": "WDC",
       "name": "Western Digital Corporation Common Stock",
       "sector": "",
-      "price": 303.83,
-      "change_pct": 2.39,
+      "price": 304.91,
+      "change_pct": 0.34,
       "market_cap": "113,730,638,820",
       "cn_name": "西部数据"
     },
@@ -492,8 +492,8 @@
       "ticker": "WMT",
       "name": "Walmart Inc. Common Stock",
       "sector": "",
-      "price": 124.18,
-      "change_pct": -0.15,
+      "price": 124.2035,
+      "change_pct": 0.03,
       "market_cap": "983,315,591,934",
       "cn_name": "沃尔玛"
     },
@@ -501,8 +501,8 @@
       "ticker": "AXON",
       "name": "Axon Enterprise, Inc. Common Stock",
       "sector": "",
-      "price": 394.29,
-      "change_pct": 2.33,
+      "price": 393.78,
+      "change_pct": -0.08,
       "market_cap": "32,108,104,014",
       "cn_name": "AXON"
     },
@@ -511,7 +511,7 @@
       "name": "Mondelez International, Inc. Class A Common Stock",
       "sector": "",
       "price": 64.59,
-      "change_pct": -1.15,
+      "change_pct": null,
       "market_cap": "81,760,500,900",
       "cn_name": "亿滋"
     },
@@ -519,8 +519,8 @@
       "ticker": "NFLX",
       "name": "Netflix, Inc. Common Stock",
       "sector": "",
-      "price": 61.885,
-      "change_pct": 3.16,
+      "price": 62.1979,
+      "change_pct": 0.5,
       "market_cap": "254,119,978,507",
       "cn_name": "奈飞"
     },
@@ -528,8 +528,8 @@
       "ticker": "STX",
       "name": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
       "sector": "",
-      "price": 509.48,
-      "change_pct": 0.97,
+      "price": 511.2,
+      "change_pct": 0.33,
       "market_cap": "116,956,793,813",
       "cn_name": "希捷"
     },
@@ -537,8 +537,8 @@
       "ticker": "ALNY",
       "name": "Alnylam Pharmaceuticals, Inc. Common Stock",
       "sector": "",
-      "price": 170.96,
-      "change_pct": -1.48,
+      "price": 175.4988,
+      "change_pct": 2.65,
       "market_cap": "22,897,967,993",
       "cn_name": "阿尔尼拉姆制药公司"
     },
@@ -546,8 +546,8 @@
       "ticker": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "sector": "",
-      "price": 268.765,
-      "change_pct": -1.18,
+      "price": 269.89,
+      "change_pct": 0.39,
       "market_cap": "3,304,196,910,000",
       "cn_name": "谷歌A类股"
     },
@@ -555,8 +555,8 @@
       "ticker": "MPWR",
       "name": "Monolithic Power Systems, Inc. Common Stock",
       "sector": "",
-      "price": 1361.23,
-      "change_pct": 5.57,
+      "price": 1357.5,
+      "change_pct": -0.27,
       "market_cap": "66,384,464,640",
       "cn_name": "Monolithic Power Systems"
     },
@@ -564,8 +564,8 @@
       "ticker": "DXCM",
       "name": "DexCom, Inc. Common Stock",
       "sector": "",
-      "price": 77.63,
-      "change_pct": 2.04,
+      "price": 77.22,
+      "change_pct": -0.54,
       "market_cap": "28,952,180,075",
       "cn_name": "德康医疗"
     },
@@ -573,8 +573,8 @@
       "ticker": "TMUS",
       "name": "T-Mobile US, Inc. Common Stock",
       "sector": "",
-      "price": 158.19,
-      "change_pct": -2.01,
+      "price": 158.9,
+      "change_pct": 0.4,
       "market_cap": "167,566,328,006",
       "cn_name": "T MOBILE US INC"
     },
@@ -582,8 +582,8 @@
       "ticker": "MELI",
       "name": "MercadoLibre, Inc. Common Stock",
       "sector": "",
-      "price": 1455.13,
-      "change_pct": 2.47,
+      "price": 1459.8982,
+      "change_pct": 0.25,
       "market_cap": "73,770,437,494",
       "cn_name": "MercadoLibre"
     },
@@ -591,8 +591,8 @@
       "ticker": "KDP",
       "name": "Keurig Dr Pepper Inc. Common Stock",
       "sector": "",
-      "price": 32.95,
-      "change_pct": -0.42,
+      "price": 32.94,
+      "change_pct": null,
       "market_cap": "47,039,914,810",
       "cn_name": "Keurig Dr Pepper Inc"
     },
@@ -600,8 +600,8 @@
       "ticker": "NBIS",
       "name": "Nebius Group N.V. Class A Ordinary Shares",
       "sector": "",
-      "price": 84.28,
-      "change_pct": -6.59,
+      "price": 83.45,
+      "change_pct": -1.0,
       "market_cap": "24,685,814,693",
       "cn_name": "NBIS"
     },
@@ -609,8 +609,8 @@
       "ticker": "AVGO",
       "name": "Broadcom Inc. Common Stock",
       "sector": "",
-      "price": 350.705,
-      "change_pct": 8.69,
+      "price": 350.4924,
+      "change_pct": -0.09,
       "market_cap": "1,674,135,861,805",
       "cn_name": "博通"
     },
@@ -618,17 +618,17 @@
       "ticker": "FTNT",
       "name": "Fortinet, Inc. Common Stock",
       "sector": "",
-      "price": 173.08,
-      "change_pct": 0.99,
-      "market_cap": "127,163,561,972",
+      "price": 172.0,
+      "change_pct": -0.64,
+      "market_cap": "127,157,684,294",
       "cn_name": "飞塔信息"
     },
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc. Common Stock",
       "sector": "",
-      "price": 349.08,
-      "change_pct": 0.35,
+      "price": 353.98,
+      "change_pct": 1.38,
       "market_cap": "1,379,828,743,790",
       "cn_name": "特斯拉"
     },
@@ -636,8 +636,8 @@
       "ticker": "NXPI",
       "name": "NXP Semiconductors N.V. Common Stock",
       "sector": "",
-      "price": 251.84,
-      "change_pct": 0.23,
+      "price": 250.78,
+      "change_pct": -0.48,
       "market_cap": "63,477,024,498",
       "cn_name": "恩智浦"
     },
@@ -645,8 +645,8 @@
       "ticker": "FANG",
       "name": "Diamondback Energy, Inc. Common Stock",
       "sector": "",
-      "price": 169.97,
-      "change_pct": -5.83,
+      "price": 170.04,
+      "change_pct": null,
       "market_cap": "47,450,157,935",
       "cn_name": "Diamondback Energy"
     },
@@ -654,8 +654,8 @@
       "ticker": "META",
       "name": "Meta Platforms, Inc. Class A Common Stock",
       "sector": "",
-      "price": 687.68,
-      "change_pct": 5.9,
+      "price": 686.9,
+      "change_pct": 0.01,
       "market_cap": "1,757,875,984,863",
       "cn_name": "Meta Platforms"
     },
@@ -663,8 +663,8 @@
       "ticker": "PANW",
       "name": "Palo Alto Networks, Inc. Common Stock",
       "sector": "",
-      "price": 439.77,
-      "change_pct": 0.15,
+      "price": 432.5,
+      "change_pct": -1.66,
       "market_cap": "361,051,170,000",
       "cn_name": "派拓网络"
     },
@@ -672,8 +672,8 @@
       "ticker": "WDAY",
       "name": "Workday, Inc. Class A Common Stock",
       "sector": "",
-      "price": 164.01,
-      "change_pct": -1.41,
+      "price": 164.0,
+      "change_pct": 0.01,
       "market_cap": "39,034,380,000",
       "cn_name": "工时公司"
     },
@@ -681,8 +681,8 @@
       "ticker": "GOOG",
       "name": "Alphabet Inc. Class C Capital Stock",
       "sector": "",
-      "price": 264.76,
-      "change_pct": -1.33,
+      "price": 265.79,
+      "change_pct": 0.37,
       "market_cap": "3,254,959,440,000",
       "cn_name": "谷歌"
     },
@@ -690,8 +690,8 @@
       "ticker": "PYPL",
       "name": "PayPal Holdings, Inc. Common Stock",
       "sector": "",
-      "price": 55.48,
-      "change_pct": 1.69,
+      "price": 55.84,
+      "change_pct": 0.63,
       "market_cap": "46,084,922,373",
       "cn_name": "贝宝"
     },
@@ -699,8 +699,8 @@
       "ticker": "SHOP",
       "name": "Shopify Inc. Class A Subordinate Voting Shares",
       "sector": "",
-      "price": 161.45,
-      "change_pct": 10.43,
+      "price": 161.6988,
+      "change_pct": 0.26,
       "market_cap": "207,708,978,999",
       "cn_name": "SHOP"
     },
@@ -708,8 +708,8 @@
       "ticker": "LITE",
       "name": "Lumentum Holdings Inc. Common Stock",
       "sector": "",
-      "price": 575.05,
-      "change_pct": 4.06,
+      "price": 580.07,
+      "change_pct": 0.92,
       "market_cap": "52,157,035,000",
       "cn_name": "Lumentum Holdings Inc. Common Stock When Issued"
     },
@@ -717,8 +717,8 @@
       "ticker": "CCEP",
       "name": "Coca-Cola Europacific Partners plc Ordinary Shares",
       "sector": "",
-      "price": 117.27,
-      "change_pct": -1.69,
+      "price": 117.97,
+      "change_pct": 0.57,
       "market_cap": "51,417,020,242",
       "cn_name": "Coca-Cola European Partners plc Ordinary Shares"
     },
@@ -726,8 +726,8 @@
       "ticker": "BKR",
       "name": "Baker Hughes Company Class A Common Stock",
       "sector": "",
-      "price": 46.38,
-      "change_pct": -0.73,
+      "price": 46.83,
+      "change_pct": 0.95,
       "market_cap": "46,058,979,578",
       "cn_name": "Michael Baker Corp"
     },
@@ -735,8 +735,8 @@
       "ticker": "PDD",
       "name": "PDD Holdings Inc. American Depositary Shares",
       "sector": "",
-      "price": 91.57,
-      "change_pct": 4.7,
+      "price": 89.2,
+      "change_pct": -2.53,
       "market_cap": "130,340,414,025",
       "cn_name": "拼多多"
     },
@@ -744,8 +744,8 @@
       "ticker": "MRNA",
       "name": "Moderna, Inc. Common Stock",
       "sector": "",
-      "price": 235.21,
-      "change_pct": -1.46,
+      "price": 234.308,
+      "change_pct": -0.34,
       "market_cap": "95,170,899,530",
       "cn_name": "MRNA"
     },
@@ -753,8 +753,8 @@
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings, Inc. Class A Common Stock",
       "sector": "",
-      "price": 231.35,
-      "change_pct": -1.37,
+      "price": 227.25,
+      "change_pct": -1.79,
       "market_cap": "238,428,505,133",
       "cn_name": "CrowdStrike"
     },
@@ -762,8 +762,8 @@
       "ticker": "DDOG",
       "name": "Datadog, Inc. Class A Common Stock",
       "sector": "",
-      "price": 165.2,
-      "change_pct": -5.28,
+      "price": 165.36,
+      "change_pct": 0.01,
       "market_cap": "59,644,228,434",
       "cn_name": "DDOG"
     },
@@ -771,17 +771,17 @@
       "ticker": "RKLB",
       "name": "Rocket Lab Corporation Common Stock",
       "sector": "",
-      "price": 55.82,
-      "change_pct": -1.5,
-      "market_cap": "35,279,407,475",
+      "price": 55.9,
+      "change_pct": 0.11,
+      "market_cap": "35,440,256,798",
       "cn_name": "RKLB"
     },
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc. Class A Common Stock",
       "sector": "",
-      "price": 179.82,
-      "change_pct": -0.58,
+      "price": 180.16,
+      "change_pct": 0.18,
       "market_cap": "433,275,835,775",
       "cn_name": "PLTR"
     },
@@ -789,8 +789,8 @@
       "ticker": "ABNB",
       "name": "Airbnb, Inc. Class A Common Stock",
       "sector": "",
-      "price": 189.58,
-      "change_pct": 2.99,
+      "price": 190.0,
+      "change_pct": 0.21,
       "market_cap": "111,386,249,707",
       "cn_name": "爱彼迎"
     },
@@ -798,8 +798,8 @@
       "ticker": "DASH",
       "name": "DoorDash, Inc. Class A Common Stock",
       "sector": "",
-      "price": 172.35,
-      "change_pct": 3.59,
+      "price": 174.0,
+      "change_pct": 0.95,
       "market_cap": "75,140,520,648",
       "cn_name": "DoorDash"
     },
@@ -807,8 +807,8 @@
       "ticker": "APP",
       "name": "Applovin Corporation Class A Common Stock",
       "sector": "",
-      "price": 448.54,
-      "change_pct": 2.32,
+      "price": 453.99,
+      "change_pct": 1.22,
       "market_cap": "148,611,200,381",
       "cn_name": "APP AppLovin"
     },
@@ -816,8 +816,8 @@
       "ticker": "CEG",
       "name": "Constellation Energy Corporation Common Stock ",
       "sector": "",
-      "price": 225.83,
-      "change_pct": -3.14,
+      "price": 226.08,
+      "change_pct": 0.07,
       "market_cap": "79,403,748,458",
       "cn_name": "CEG"
     },
@@ -825,8 +825,8 @@
       "ticker": "GEHC",
       "name": "GE HealthCare Technologies Inc. Common Stock ",
       "sector": "",
-      "price": 78.38,
-      "change_pct": 0.69,
+      "price": 78.41,
+      "change_pct": null,
       "market_cap": "35,438,563,194",
       "cn_name": "GEHC"
     },
@@ -834,8 +834,8 @@
       "ticker": "LIN",
       "name": "Linde plc Ordinary Shares",
       "sector": "",
-      "price": 504.43,
-      "change_pct": -0.7,
+      "price": 505.04,
+      "change_pct": 0.1,
       "market_cap": "231,575,630,641",
       "cn_name": "Linde Plc"
     },
@@ -843,8 +843,8 @@
       "ticker": "ARM",
       "name": "Arm Holdings plc American Depositary Shares",
       "sector": "",
-      "price": 157.045,
-      "change_pct": 3.24,
+      "price": 157.05,
+      "change_pct": 0.06,
       "market_cap": "167,104,557,050",
       "cn_name": "ARM"
     },
@@ -853,7 +853,7 @@
       "name": "Thomson Reuters Corporation Common Shares",
       "sector": "",
       "price": 105.0,
-      "change_pct": -1.31,
+      "change_pct": null,
       "market_cap": "45,513,180,825",
       "cn_name": "汤姆逊-路透"
     },
@@ -861,8 +861,8 @@
       "ticker": "FER",
       "name": "Ferrovial N.V. Ordinary Shares",
       "sector": "",
-      "price": 60.764,
-      "change_pct": 2.94,
+      "price": 60.77,
+      "change_pct": null,
       "market_cap": "43,717,130,843",
       "cn_name": "FER"
     },
@@ -870,8 +870,8 @@
       "ticker": "ALAB",
       "name": "Astera Labs, Inc. Common Stock",
       "sector": "",
-      "price": 187.08,
-      "change_pct": 4.22,
+      "price": 188.0,
+      "change_pct": 0.5,
       "market_cap": "32,698,230,591",
       "cn_name": "ALAB"
     },
@@ -879,8 +879,8 @@
       "ticker": "SNDK",
       "name": "Sandisk Corporation Common Stock",
       "sector": "",
-      "price": 85.53,
-      "change_pct": 0.12,
+      "price": 86.3838,
+      "change_pct": 0.93,
       "market_cap": "109,530,194,060",
       "cn_name": "闪迪"
     },
@@ -888,8 +888,8 @@
       "ticker": "CRWV",
       "name": "CoreWeave, Inc. Class A Common Stock",
       "sector": "",
-      "price": 40.74,
-      "change_pct": -7.26,
+      "price": 40.3823,
+      "change_pct": -0.9,
       "market_cap": "22,941,741,996",
       "cn_name": "CRWV"
     },
@@ -897,8 +897,8 @@
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. Class A Common Stock",
       "sector": "",
-      "price": 144.88,
-      "change_pct": 4.07,
+      "price": 144.25,
+      "change_pct": -0.35,
       "market_cap": "1,967,624,510,160",
       "cn_name": "SpaceX"
     },
@@ -906,8 +906,8 @@
       "ticker": "HONA",
       "name": "Honeywell Aerospace Inc. Common Stock ",
       "sector": "",
-      "price": 161.83,
-      "change_pct": -1.09,
+      "price": 162.9,
+      "change_pct": 0.55,
       "market_cap": "51,305,262,020",
       "cn_name": "HONA"
     }
@@ -4844,20 +4844,335 @@
   ],
   "news": [
     {
-      "ticker": "TER",
-      "title": "Teradyne (TER) Stock Slides as Market Rises: Facts to Know Before You Trade",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-stock-slides-market-220001198.html?.tsrc=rss",
-      "date": "Tue, 08 Dec 2026 22:00:01 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "ticker": "PDD",
+      "title": "Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-sinks-40-7-160700519.html?.tsrc=rss",
+      "date": "Wed, 09 Dec 2026 16:07:00 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
       "related": [
-        "TER"
+        "PDD"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "TER",
+          "ticker": "PDD",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "IDXX",
+      "title": "IDEXX Laboratories Stock: Is IDXX Underperforming the Healthcare Sector?",
+      "link": "https://www.barchart.com/story/news/9207417/idexx-laboratories-stock-is-idxx-underperforming-the-healthcare-sector?.tsrc=rss",
+      "date": "Wed, 09 Dec 2026 14:21:43 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "IDXX"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "IDXX",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "IDXX",
+      "title": "Is IDEXX Stock Really Expensive?",
+      "link": "https://www.trefis.com/stock/idxx/articles/632415/is-idexx-stock-really-expensive/2026-12-09?.tsrc=rss",
+      "date": "Wed, 09 Dec 2026 12:11:01 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "IDXX"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "IDXX",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "IDXX",
+      "title": "Is IDEXX Stock Worth Keeping in Your Portfolio Now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/idexx-stock-worth-keeping-portfolio-114700167.html?.tsrc=rss",
+      "date": "Wed, 09 Dec 2026 11:47:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "IDXX"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "IDXX",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "IDXX",
+      "title": "AI in Animal Health Market Forecast to Grow from $2.17 Billion (2026) to $4.5 Billion by 2030, Profiling Zoetis, IDEXX Laboratories, Merck Animal Health, Elanco & 16 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-animal-health-market-forecast-142100124.html?.tsrc=rss",
+      "date": "Tue, 08 Dec 2026 14:21:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "IDXX"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "IDXX",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "ALNY",
+      "title": "Why Alnylam Stock Isn't As Cheap As It Looks",
+      "link": "https://www.trefis.com/stock/alny/articles/633793/why-alnylam-stock-isn-t-as-cheap-as-it-looks/2026-12-10?.tsrc=rss",
+      "date": "Thu, 10 Dec 2026 17:30:04 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "ALNY"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "ALNY",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "PDD",
+      "title": "Is PDD Holdings (PDD) Still Trading At A Discount On Its Q3 2026 Earnings?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pdd-holdings-pdd-still-trading-221410312.html?.tsrc=rss",
+      "date": "Thu, 03 Dec 2026 22:14:10 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "PDD"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "PDD",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "title": "Palo Alto and Cloudflare Are the Next Generation AI Based Security, per Ted Mortonson. Money Is Following",
+      "link": "https://www.tikr.com/blog/palo-alto-and-cloudflare-are-the-next-generation-ai-based-security-per-ted-mortonson-money-is-following?ref=yahoofinance&amp;tlnk=yf-261213-7c48jv2w&amp;.tsrc=rss",
+      "date": "Sun, 13 Dec 2026 21:58:58 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "CRWD"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWD",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "title": "Michael Burry Takes Aim at Palo Alto Networks Due to Its Rich Valuation, But PANW Stock Still Is a Good Buy Here",
+      "link": "https://www.barchart.com/story/news/9267144/michael-burry-takes-aim-at-palo-alto-networks-due-to-its-rich-valuation-but-panw-stock-still-is-a-good-buy-here?.tsrc=rss",
+      "date": "Sun, 13 Dec 2026 21:55:26 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "CRWD"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWD",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "title": "Jefferies Raises Its Palo Alto Networks Target to $550. Is It Still Too Low?",
+      "link": "https://www.tikr.com/blog/jefferies-raises-its-palo-alto-networks-target-to-550-is-it-still-too-low?ref=yahoofinance&amp;tlnk=yf-261213-fgq937fg&amp;.tsrc=rss",
+      "date": "Sun, 13 Dec 2026 15:51:57 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "CRWD"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWD",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "115% Upside for Marvell? Barclays Thinks So, and Heres How",
+      "link": "https://www.tikr.com/blog/115-upside-for-marvell-barclays-thinks-so-and-heres-how?ref=yahoofinance&amp;tlnk=yf-261212-4qjg65h5&amp;.tsrc=rss",
+      "date": "Sat, 12 Dec 2026 20:06:25 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MRVL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MRVL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "Broadcoms AI Revenue Goes From Something Like $125 Billion to $230 Billion-Plus, per Stephanie Link. Can It Deliver?",
+      "link": "https://www.tikr.com/blog/broadcoms-ai-revenue-goes-from-something-like-125-billion-to-230-billion-plus-per-stephanie-link-can-it-deliver?ref=yahoofinance&amp;tlnk=yf-261212-x93pxxhv&amp;.tsrc=rss",
+      "date": "Sat, 12 Dec 2026 11:50:44 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AVGO"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MRVL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "ALNY",
+      "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html?.tsrc=rss",
+      "date": "Sat, 12 Dec 2026 07:36:07 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "NDX"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "ALNY",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "title": "CrowdStrike (CRWD) Stock Gets Fair Value Bump As Zscaler Deal Debate Builds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-crwd-stock-gets-fair-001332829.html?.tsrc=rss",
+      "date": "Sat, 12 Dec 2026 00:13:32 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "CRWD"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWD",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "PDD",
+      "title": "Billionaire Duan Yongpings H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
+      "link": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss",
+      "date": "Sat, 05 Dec 2026 20:01:32 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "PDD",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "Premarket movers: Coherent, Marvell Rise on BofA upgrades; Anthropic, Vanda slide",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-coherent-marvell-rise-124240871.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:42:40 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "MRVL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MRVL",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -4866,15 +5181,15 @@
     },
     {
       "ticker": "TSLA",
-      "title": "Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots.",
-      "link": "https://finance.yahoo.com/markets/stocks/article/forget-the-spacex-deal-teslas-real-jackpot-could-be-robotaxis-and-humanoid-robots-120000987.html?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars",
+      "link": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:32:05 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
         "TSLA"
       ],
-      "impact": "low",
+      "impact": "medium",
       "ai": false,
       "impacts": [
         {
@@ -4886,20 +5201,41 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and History Is Abundantly Clear About What Comes Next for Stocks",
-      "link": "https://www.fool.com/investing/2026/12/13/we-witnessed-stock-market-do-something-3rd-time-in-156-years-history-is-clear-what-comes-next-for-stocks/?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:51:01 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
+      "ticker": "TSLA",
+      "title": "What Can Make Tesla Stock A Buy?",
+      "link": "https://www.trefis.com/stock/tsla/articles/634519/what-can-make-tesla-stock-a-buy-2/2026-12-14?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:25:41 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
       "related": [
-        "NVDA"
+        "TSLA"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
+          "ticker": "TSLA",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Is VUG ETF's 16% Fall A Dip To Buy?",
+      "link": "https://www.trefis.com/stock/vug/articles/634681/vug-etf-fell-hard-is-it-a-dip-to-buy/2026-12-14?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:22:34 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -4907,10 +5243,31 @@
       ]
     },
     {
+      "ticker": "GOOGL",
+      "title": "This Group Will Pay For AI Profits In 2027. It Owns 88% Of Stocks",
+      "link": "https://www.trefis.com/stock/googl/articles/634439/this-group-will-pay-for-ai-profits-in-2027-it-owns-88-of-stocks/2026-12-14?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:22:34 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "GOOGL"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
       "ticker": "NVDA",
-      "title": "3 Stocks I'm Never Selling",
-      "link": "https://www.fool.com/investing/2026/12/13/3-stocks-i-m-never-selling/?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:43:02 +0000",
+      "title": "Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers",
+      "link": "https://www.fool.com/investing/2026/12/14/nvidia-10q-filing-is-a-mess-theres-bigger-problem-for-jensen-huang-beyond-the-numbers/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:21:02 +0000",
       "sentiment": "bear",
       "keyword_score": -1.0,
       "related": [
@@ -4928,20 +5285,21 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "Nvidia Looks a Little Bit Less Generous With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First",
-      "link": "https://www.tikr.com/blog/nvidia-looks-a-little-bit-less-generous-with-financial-support-per-a-closing-bell-guest-coreweave-feels-it-first?ref=yahoofinance&amp;tlnk=yf-261213-gf3jjc29&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:33:01 +0000",
+      "ticker": "MSFT",
+      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
+      "link": "https://247wallst.com/investing/2026/12/14/should-instagram-and-whatsapp-going-down-during-a-microsoft-azure-outage-worry-meta-investors/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:19:33 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA"
+        "MSFT",
+        "META"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
+          "ticker": "MSFT",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -4949,20 +5307,21 @@
       ]
     },
     {
-      "ticker": "CRWV",
-      "title": "Nvidia Looks a Little Bit Less Generous With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First",
-      "link": "https://www.tikr.com/blog/nvidia-looks-a-little-bit-less-generous-with-financial-support-per-a-closing-bell-guest-coreweave-feels-it-first?ref=yahoofinance&amp;tlnk=yf-261213-gf3jjc29&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:33:01 +0000",
+      "ticker": "META",
+      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
+      "link": "https://247wallst.com/investing/2026/12/14/should-instagram-and-whatsapp-going-down-during-a-microsoft-azure-outage-worry-meta-investors/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:19:33 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA"
+        "MSFT",
+        "META"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "CRWV",
+          "ticker": "META",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -4971,13 +5330,13 @@
     },
     {
       "ticker": "MSFT",
-      "title": "Today Is the First Time a Fund Manager Doubts AI Capex Estimates. Nvidia Holders Should Listen",
-      "link": "https://www.tikr.com/blog/today-is-the-first-time-a-fund-manager-doubts-ai-capex-estimates-nvidia-holders-should-listen?ref=yahoofinance&amp;tlnk=yf-261213-49w6f42p&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:21:19 +0000",
+      "title": "Is Microsoft Stock At $440 Worth The AI Wait?",
+      "link": "https://www.trefis.com/stock/msft/articles/634564/is-microsoft-stock-at-440-worth-the-ai-wait/2026-12-14?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:18:14 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA"
+        "MSFT"
       ],
       "impact": "medium",
       "ai": false,
@@ -4991,20 +5350,107 @@
       ]
     },
     {
-      "ticker": "GOOGL",
-      "title": "Today Is the First Time a Fund Manager Doubts AI Capex Estimates. Nvidia Holders Should Listen",
-      "link": "https://www.tikr.com/blog/today-is-the-first-time-a-fund-manager-doubts-ai-capex-estimates-nvidia-holders-should-listen?ref=yahoofinance&amp;tlnk=yf-261213-49w6f42p&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:21:19 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
+      "ticker": "AAPL",
+      "title": "Is Apple Stock High On Profit Or Fewer Shares?",
+      "link": "https://www.trefis.com/stock/aapl/articles/634555/is-apple-stock-high-on-profit-or-fewer-shares/2026-12-14?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:16:07 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
       "related": [
-        "NVDA"
+        "AAPL"
       ],
-      "impact": "medium",
+      "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "GOOGL",
+          "ticker": "AAPL",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Hits $4.96T at 37x EarningsMetas 3.64B Users Cost Half as Much",
+      "link": "https://247wallst.com/investing/2026/12/14/apple-hits-4-96t-at-37x-earnings-metas-3-64b-users-cost-half-as-much/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:15:49 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL",
+        "META"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Apple Hits $4.96T at 37x EarningsMetas 3.64B Users Cost Half as Much",
+      "link": "https://247wallst.com/investing/2026/12/14/apple-hits-4-96t-at-37x-earnings-metas-3-64b-users-cost-half-as-much/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:15:49 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL",
+        "META"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
+      "link": "https://247wallst.com/investing/2026/12/14/marvell-drops-8-before-raising-guidance-while-broadcom-rides-a-125b-ai-run-rate/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:15:31 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "AVGO"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MRVL",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
+      "link": "https://www.fool.com/investing/2026/12/14/prediction-this-will-be-the-world-s-largest-company-by-year-end-2027-hint-it-s-not-apple-or-nvidia/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:01:02 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA",
+        "AAPL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5013,9 +5459,73 @@
     },
     {
       "ticker": "GOOGL",
-      "title": "Elon Musk Admits Googles Got a Better Hand Than SpaceX in AI. About Time Google Won Something",
-      "link": "https://www.tikr.com/blog/elon-musk-admits-googles-got-a-better-hand-than-spacex-in-ai-about-time-google-won-something?ref=yahoofinance&amp;tlnk=yf-261213-66fp7965&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:20:35 +0000",
+      "title": "2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years",
+      "link": "https://www.fool.com/investing/2026/12/14/2-exceptional-growth-stocks-to-buy-in-december-and-hold-for-20-years/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:01:02 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
+      "link": "https://www.fool.com/investing/2026/12/14/prediction-this-will-be-the-world-s-largest-company-by-year-end-2027-hint-it-s-not-apple-or-nvidia/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:01:02 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA",
+        "AAPL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Jimmie Johnson has a NASCAR team and investors are lining up",
+      "link": "https://finance.yahoo.com/video/jimmie-johnson-nascar-team-investors-120000738.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "JNJ"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Google's new AI predicts how our cells talk to each other",
+      "link": "https://finance.yahoo.com/video/googles-ai-predicts-cells-talk-120000474.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -5034,13 +5544,36 @@
     },
     {
       "ticker": "NVDA",
-      "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
-      "link": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000",
+      "title": "Deloitte Sees Memory Taking 36% of Hyperscaler Capex, Up From About 30%. Micron Gains at Nvidias Expense",
+      "link": "https://www.tikr.com/blog/deloitte-sees-memory-taking-36-of-hyperscaler-capex-up-from-about-30-micron-gains-at-nvidias-expense?ref=yahoofinance&amp;tlnk=yf-261214-x4cxpg38&amp;.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:50:25 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "NVDA",
+        "MU"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Amazon Down on Nvidia Chips With 2 Million GPU Order",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-down-nvidia-chips-2-114659539.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:46:59 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA"
+        "NVDA",
+        "AMZN"
       ],
       "impact": "medium",
       "ai": false,
@@ -5054,64 +5587,21 @@
       ]
     },
     {
-      "ticker": "GOOGL",
-      "title": "This One \"Magnificent Seven\" Stock Is Down 30% From Its High. Here's Why It's Worth Buying Before 2027.",
-      "link": "https://www.fool.com/investing/2026/12/13/magnificent-seven-stock-down-30-from-high-why-worth-buying-before-2027/?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 10:25:01 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Nvidia Has Its Problems Right Now. Broadcom Does Not, per Stephanie Link. Is It Time to Switch?",
-      "link": "https://www.tikr.com/blog/nvidia-has-its-problems-right-now-broadcom-does-not-per-stephanie-link-is-it-time-to-switch?ref=yahoofinance&amp;tlnk=yf-261213-fgv55hrq&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 09:50:36 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NVDA",
-        "AVGO"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AVGO",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Opinion: Anthropic Is Going to Launch a Windows Mac OS Competitor, per Jason Calacanis. Microsoft and Apple Should Worry",
-      "link": "https://www.tikr.com/blog/opinion-anthropic-is-going-to-launch-a-windows-mac-os-competitor-per-jason-calacanis-microsoft-and-apple-should-worry?ref=yahoofinance&amp;tlnk=yf-261213-7v99vjvp&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 09:35:56 +0000",
+      "ticker": "AMZN",
+      "title": "Amazon Down on Nvidia Chips With 2 Million GPU Order",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-down-nvidia-chips-2-114659539.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:46:59 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "AAPL",
-        "MSFT"
+        "NVDA",
+        "AMZN"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AAPL",
+          "ticker": "AMZN",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5119,42 +5609,22 @@
       ]
     },
     {
-      "ticker": "TSLA",
-      "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-      "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 09:30:02 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
+      "ticker": "MSFT",
+      "title": "Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Todays Market",
+      "link": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-meta%2C-microsoft%2C.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:38:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "TSLA",
-        "MU"
+        "MSFT",
+        "META",
+        "ORCL"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "TSLA",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It.",
-      "link": "https://www.fool.com/investing/2026/12/13/dan-ives-says-tesla-investors-now-have-to-judge-the-stock-on-its-own-here-s-how-to-do-it/?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 09:01:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
+          "ticker": "MSFT",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5163,9 +5633,53 @@
     },
     {
       "ticker": "META",
-      "title": "AI Capex Is Running Into a Lot of Its Own Frications, per a CNBC Guest. Nvidia Sells Into It",
-      "link": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&amp;tlnk=yf-261213-f77rrh8m&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 08:36:04 +0000",
+      "title": "Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Todays Market",
+      "link": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-meta%2C-microsoft%2C.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:38:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT",
+        "META",
+        "ORCL"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft restores Azure Storage after multi-region outage",
+      "link": "https://www.verdict.co.uk/microsoft-restores-azure-storage-outage/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:34:18 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "The Data Center Build-Out Is Poised to Slow Down Next Year, per Torsten Slok. Bad News for Nvidia",
+      "link": "https://www.tikr.com/blog/the-data-center-build-out-is-poised-to-slow-down-next-year-per-torsten-slok-bad-news-for-nvidia?ref=yahoofinance&amp;tlnk=yf-261214-6mgr9224&amp;.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:05:19 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -5183,42 +5697,20 @@
       ]
     },
     {
-      "ticker": "AVGO",
-      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes  IO Fund Flags Key Risks",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 08:30:50 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "AMD"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AVGO",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "title": "For Every Nvidia, You Have a Broadcom, per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
-      "link": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&amp;tlnk=yf-261213-xqmxwv6m&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 07:52:02 +0000",
+      "ticker": "AAPL",
+      "title": "Calling iPhone owners. Apple settlement claim deadline is days away",
+      "link": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/14/apple-iphone-settlement-claim-deadline-payout/93193428007/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:01:59 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA",
-        "AVGO"
+        "AAPL"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AVGO",
+          "ticker": "AAPL",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5227,146 +5719,19 @@
     },
     {
       "ticker": "TSLA",
-      "title": "TSLA Stock Has Tumbled Over 22% This Year  Gary Black Sees It Falling Further: Here's Why",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-fall-over-22-ytd-2026-gary-black-sees-tesla-shares-falling-further/cN5tXBFR9zF?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 05:51:44 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
+      "title": "Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson",
+      "link": "https://finance.yahoo.com/video/why-nascars-tv-deal-worth-110000400.html?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 11:00:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "TSLA"
+        "JNJ"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
           "ticker": "TSLA",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
-      "link": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 05:20:02 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "OpenAIs Value Is Slipping to $1.2 or $1.1 Trillion, per Dan Nathan. Thats Bad News for Microsoft",
-      "link": "https://www.tikr.com/blog/openais-value-is-slipping-to-1-2-or-1-1-trillion-per-dan-nathan-thats-bad-news-for-microsoft?ref=yahoofinance&amp;tlnk=yf-261213-34p86q37&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 03:52:51 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "5 urgent governance challenges AI must answer",
-      "link": "https://finance.yahoo.com/technology/ai/articles/5-urgent-governance-challenges-ai-030446701.html?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 03:04:46 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
-      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html?.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 02:30:05 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AVGO"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AVGO",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "Oracle Could Be a Contagion for the Rest of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next",
-      "link": "https://www.tikr.com/blog/oracle-could-be-a-contagion-for-the-rest-of-ai-if-funding-tightens-per-a-market-analyst-coreweave-is-next?ref=yahoofinance&amp;tlnk=yf-261212-gqgg4mjx&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 00:35:30 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "ORCL"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "OpenAI and Anthropic Are IBM and Oracle, per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-      "link": "https://www.tikr.com/blog/openai-and-anthropic-are-ibm-and-oracle-per-an-ai-startup-founder-so-who-becomes-the-microsoft-of-ai?ref=yahoofinance&amp;tlnk=yf-261212-xj6pv35q&amp;.tsrc=rss",
-      "date": "Sun, 13 Dec 2026 00:20:34 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT",
-        "ORCL"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5375,221 +5740,9 @@
     },
     {
       "ticker": "AMZN",
-      "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
-      "link": "https://www.tikr.com/blog/nvidia-went-from-9-75-billion-in-profits-four-years-ago-to-about-120-billion-can-its-margins-hold?ref=yahoofinance&amp;tlnk=yf-261212-44pvvvch&amp;.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 22:51:20 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "NVDA"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Billionaire Abigail Johnsons Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-      "link": "https://247wallst.com/investing/2026/12/12/billionaire-abigail-johnsons-fidelity-reported-a-2-3-trillion-13f-portfolio-and-nvidia-alone-is-9-2-of-it/?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 21:33:11 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "NVDA",
-        "JNJ"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Warren Buffett Called Apple a Better Business Than Any We Own, Then Sold 75% of It. Heres What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
-      "link": "https://www.barchart.com/story/news/9258716/warren-buffett-called-apple-a-better-business-than-any-we-own-then-sold-75-of-it-heres-what-that-sale-cost-berkshire-as-aapl-stock-hits-5-trillion?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 20:30:03 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AAPL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Apple (AAPL) Deepens Its Ireland Footprint",
-      "link": "https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 17:17:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AAPL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Netflix Just Won the World Cup Rights for 2030 and 2034",
-      "link": "https://247wallst.com/investing/2026/12/12/netflix-just-won-the-world-cup-rights-for-2030-and-2034/?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 17:13:21 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "NFLX"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "CoreWeave Stock: Bears Are Focused on Funding. Bulls See Something Bigger.",
-      "link": "https://www.barchart.com/story/news/9257366/coreweave-stock-bears-are-focused-on-funding-bulls-see-something-bigger?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 16:30:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "CRWV"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "Anthropic Is Joining the Nasdaq 100and CoreWeave Is Getting the Boot",
-      "link": "https://finance.yahoo.com/m/7207d154-0ddf-3959-baa3-05c9b36198dc/anthropic-is-joining-the.html?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 16:18:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "NDX"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Dollar General takes on Walmart, Amazon with new delivery service",
-      "link": "https://www.thestreet.com/retail/dollar-general-takes-on-walmart-amazon-with-new-delivery-service?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 16:17:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AMZN",
-        "WMT"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "SHOP",
-      "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-jumps-10-upside-160742568.html?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 16:07:42 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "SHOP"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "SHOP",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really a Hyperscaler Model?",
-      "link": "https://www.tikr.com/blog/nebius-is-down-4-in-a-year-despite-571-revenue-growth-is-it-really-a-hyperscaler-model?ref=yahoofinance&amp;tlnk=yf-261212-x24vc85w&amp;.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 16:06:42 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "NBIS"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NBIS",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "We Dont See Any Buildup of Inventory, Says Western Digitals CEO. The Classic Peak Signal Isnt Showing Up",
-      "link": "https://www.tikr.com/blog/we-dont-see-any-buildup-of-inventory-says-western-digitals-ceo-the-classic-peak-signal-isnt-showing-up?ref=yahoofinance&amp;tlnk=yf-261212-hgrg5428&amp;.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 15:28:48 +0000",
+      "title": "2026 Is Almost Over. Here Are 3 Things Every Amazon Investor Should Know Heading Into 2027.",
+      "link": "https://www.fool.com/investing/2026/12/14/2026-is-almost-over-here-are-3-things-every-amazon-investor-should-know-heading-into-2027/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 10:05:02 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -5607,62 +5760,41 @@
       ]
     },
     {
-      "ticker": "SHOP",
-      "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 15:10:50 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "ticker": "AMZN",
+      "title": "AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel",
+      "link": "https://www.ccn.com/news/crypto/aws-executive-highlights-xrp-ledger-analyst-draws-amazon-parallel/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 09:46:21 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
       "related": [
-        "SHOP"
+        "AMZN"
       ],
-      "impact": "medium",
+      "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "SHOP",
-          "score": 1.0,
-          "direction": "bull",
+          "ticker": "AMZN",
+          "score": -1.0,
+          "direction": "bear",
           "reason": "关键词规则"
         }
       ]
     },
     {
-      "ticker": "SHOP",
-      "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
-      "link": "https://247wallst.com/investing/2026/12/12/cathie-wood-sold-shopify-and-bought-this-beaten-down-nuclear-stock/?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 14:03:38 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "ticker": "ALNY",
+      "title": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 05:40:56 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "SHOP"
+        "NDX"
       ],
       "impact": "high",
       "ai": false,
       "impacts": [
         {
-          "ticker": "SHOP",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-      "link": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 13:33:33 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "META"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
+          "ticker": "ALNY",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5670,20 +5802,42 @@
       ]
     },
     {
-      "ticker": "META",
-      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
-      "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 11:05:02 +0000",
+      "ticker": "AMZN",
+      "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
+      "link": "https://www.fool.com/investing/2026/12/13/amazon-just-reiterated-its-plan-to-deploy-2-million-more-nvidia-gpus-here-s-what-i-think-of-nvidia-stock-now/?.tsrc=rss",
+      "date": "Mon, 14 Dec 2026 04:33:01 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA",
+        "AMZN"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "ALNY",
+      "title": "Alnylam's $1.9 Billion Tax Gain Makes It Look Cheap",
+      "link": "https://www.trefis.com/stock/alny/articles/633779/alnylam-s-1-9-billion-tax-gain-makes-it-look-cheap/2026-12-11?.tsrc=rss",
+      "date": "Fri, 11 Dec 2026 11:09:03 +0000",
       "sentiment": "bull",
       "keyword_score": 1.0,
       "related": [
-        "META"
+        "ALNY"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "META",
+          "ticker": "ALNY",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5691,168 +5845,20 @@
       ]
     },
     {
-      "ticker": "SHOP",
-      "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
-      "link": "https://www.fool.com/investing/2026/12/12/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history-says-what-its-other-fast-rallies-led-to/?.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 10:03:02 +0000",
+      "ticker": "PDD",
+      "title": "Investors Heavily Search PDD Holdings Inc. Sponsored ADR (PDD): Here is What You Need to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-pdd-holdings-130005971.html?.tsrc=rss",
+      "date": "Fri, 04 Dec 2026 13:00:05 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "SHOP"
+        "PDD"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "SHOP",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Shopify Is Up 14% in a Week. Is Metas Muse Really That Good?",
-      "link": "https://www.tikr.com/blog/shopify-is-up-14-in-a-week-is-metas-muse-really-that-good?ref=yahoofinance&amp;tlnk=yf-261212-2jvpwgjf&amp;.tsrc=rss",
-      "date": "Sat, 12 Dec 2026 03:48:16 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "META",
-        "SHOP"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TER",
-      "title": "3 Reasons Why Growth Investors Shouldn't Overlook Teradyne (TER)",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502243.html?.tsrc=rss",
-      "date": "Mon, 07 Dec 2026 16:45:02 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "TER"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TER",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "title": "As Cloudflare Teams Up With Nebius, Heres How You Should Play NET Stock Now",
-      "link": "https://www.barchart.com/story/news/9249490/as-cloudflare-teams-up-with-nebius-heres-how-you-should-play-net-stock-now?.tsrc=rss",
-      "date": "Fri, 11 Dec 2026 20:37:55 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "NBIS"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NBIS",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "title": "Nebius Sinks 6% as Wells Fargo Warns Neocloud Credit Risk Is Beginning to Translate Into Project Delays",
-      "link": "https://www.tikr.com/blog/nebius-sinks-6-as-wells-fargo-warns-neocloud-credit-risk-is-beginning-to-translate-into-project-delays?ref=yahoofinance&amp;tlnk=yf-261211-wjwp3vrx&amp;.tsrc=rss",
-      "date": "Fri, 11 Dec 2026 18:05:12 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NBIS"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NBIS",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "title": "The Neocloud Sell-Off Is Exposing a Growing Divide Between These 3 Stocks",
-      "link": "https://www.marketbeat.com/articles/the-neocloud-sell-off-is-exposing-a-growing-divide-between-these-3-stocks/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
-      "date": "Fri, 11 Dec 2026 16:40:00 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NBIS"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "NBIS",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TER",
-      "title": "Teradyne is Overvalued at 21.34X P/E: Should You Still Buy the Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/teradyne-overvalued-21-34x-p-132400163.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 13:24:00 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "TER"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TER",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TER",
-      "title": "Here's How Much a $1000 Investment in Teradyne Made 10 Years Ago Would Be Worth Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-teradyne-123004669.html?.tsrc=rss",
-      "date": "Fri, 04 Dec 2026 12:30:04 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TER"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TER",
+          "ticker": "PDD",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5868,7 +5874,7 @@
       "period": "Q2 FY2027",
       "confidence": "confirmed",
       "note": "AI芯片霸主，财报对纳指影响最大",
-      "days_left": -109,
+      "days_left": -110,
       "soon": false
     },
     {
@@ -5878,7 +5884,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "云业务增速 + AI搜索竞争",
-      "days_left": -47,
+      "days_left": -48,
       "soon": false
     },
     {
@@ -5888,7 +5894,7 @@
       "period": "Q3 2026",
       "confidence": "confirmed",
       "note": "PE 300+，财报是生死局",
-      "days_left": -46,
+      "days_left": -47,
       "soon": false
     },
     {
@@ -5898,7 +5904,7 @@
       "period": "Q3 FY2027",
       "confidence": "estimated",
       "note": "云+AI收入是关键",
-      "days_left": -46,
+      "days_left": -47,
       "soon": false
     },
     {
@@ -5908,7 +5914,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "广告 + AI资本开支指引",
-      "days_left": -46,
+      "days_left": -47,
       "soon": false
     },
     {
@@ -5918,7 +5924,7 @@
       "period": "Q4 FY2026",
       "confidence": "estimated",
       "note": "iPhone销量 + 服务收入",
-      "days_left": -45,
+      "days_left": -46,
       "soon": false
     },
     {
@@ -5928,7 +5934,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "AWS增速 + 零售利润率",
-      "days_left": -45,
+      "days_left": -46,
       "soon": false
     }
   ],
@@ -5943,8 +5949,8 @@
       "change_pct": 0.28
     },
     "vix": {
-      "close": 23.25,
-      "change_pct": -11.36
+      "close": 23.63,
+      "change_pct": 1.63
     },
     "irx": {
       "close": 4.24,
