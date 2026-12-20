@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19 04:22:17",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-20 04:03:31",
+  "today": "2026-12-20",
   "nasdaq100": [
     {
       "ticker": "AAPL",
@@ -4886,84 +4886,20 @@
       ]
     },
     {
-      "ticker": "AXON",
-      "title": "Can Axon Boost Margin Performance Amid Cost Pressures?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/axon-boost-margin-performance-amid-130700820.html?.tsrc=rss",
-      "date": "Thu, 17 Dec 2026 13:07:00 +0000",
+      "ticker": "MSFT",
+      "title": "Microsoft has a $33 billion business investors may overlook",
+      "link": "https://www.thestreet.com/investing/microsoft-has-a-33-billion-business-investors-may-overlook?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 03:33:00 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "AXON"
+        "MSFT"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AXON",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-      "link": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 04:17:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "NVDA",
-        "TSLA"
-      ],
-      "impact": "high",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
-      "link": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 03:35:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "TSLA"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "title": "1 Major Red Flag for Apple Investors in 2027",
-      "link": "https://www.fool.com/investing/2026/12/18/1-major-red-flag-for-apple-investors-in-2027/?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 03:00:02 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AAPL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AAPL",
+          "ticker": "MSFT",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -4972,9 +4908,9 @@
     },
     {
       "ticker": "NVDA",
-      "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
-      "link": "https://www.fool.com/investing/2026/12/18/prediction-this-is-what-a-usd1-000-investment-in-nvidia-stock-will-be-worth-by-2030/?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 02:06:02 +0000",
+      "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+      "link": "https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 02:50:01 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -4992,20 +4928,147 @@
       ]
     },
     {
-      "ticker": "META",
-      "title": "Court Rejects Metas Attempt to Dismiss Consumer Fraud Case",
-      "link": "https://finance.yahoo.com/media-advertising/articles/court-rejects-meta-attempt-dismiss-014100025.html?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 01:41:00 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
+      "ticker": "NVDA",
+      "title": "Wells Fargo resets Nvidia stock price target",
+      "link": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 02:47:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "META"
+        "NVDA"
       ],
-      "impact": "high",
+      "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "META",
+          "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "title": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market Totally Undersupplied Through 2028",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-slides-nearly-7-023004891.html?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 02:30:04 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MU"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MU",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "link": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 02:03:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA",
+        "AVGO"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Trump admins clumsy Nvidia moves are more crony than capitalism  and have crippled its stock price",
+      "link": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 01:39:17 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
+      "link": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 01:16:26 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AMZN"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "title": "Micron Trimmed Its First-Half Capex to $24 Billion From $25 Billion. Holding Back Supply Protects Its Pricing",
+      "link": "https://www.tikr.com/blog/micron-trimmed-its-first-half-capex-to-24-billion-from-25-billion-holding-back-supply-protects-its-pricing?ref=yahoofinance&amp;tlnk=yf-261219-f9grjrq4&amp;.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 00:50:19 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MU"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MU",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon loses NYC delivery fight, warns of potential $5 fee",
+      "link": "https://www.thestreet.com/employment/amazon-loses-nyc-delivery-fight-warns-of-potential-5-fee?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 00:37:00 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "AMZN"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
           "score": -1.0,
           "direction": "bear",
           "reason": "关键词规则"
@@ -5013,14 +5076,78 @@
       ]
     },
     {
-      "ticker": "GOOGL",
-      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 01:15:55 +0000",
+      "ticker": "MU",
+      "title": "Why Is Micron Technology (MU) Spending $25 Billion On U.S. HBM Packaging?",
+      "link": "https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 00:11:12 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "GOOGL"
+        "MU"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MU",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "title": "In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development",
+      "link": "https://finance.yahoo.com/technology/ai/articles/spotlight-coreweave-crwv-gets-36-000153501.html?.tsrc=rss",
+      "date": "Sun, 20 Dec 2026 00:01:53 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "CRWV"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWV",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
+      "link": "https://www.fool.com/investing/2026/12/19/bought-tesla-stock-for-the-spacex-merger-here-are-your-3-options-now/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 23:35:01 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "high",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Cramers OpenAI warning sends a signal to Oracle stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/cramers-openai-warning-sends-a-signal-to-oracle-stock-investors?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 23:07:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT",
+        "ORCL"
       ],
       "impact": "medium",
       "ai": false,
@@ -5034,10 +5161,73 @@
       ]
     },
     {
+      "ticker": "AMZN",
+      "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+      "link": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 21:35:30 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AMZN"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AMZN",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Cathie Woods Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+      "link": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 20:50:02 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+      "link": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 20:20:02 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AAPL"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
       "ticker": "MSFT",
-      "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade ANT, BB, MSFT, NKE In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 01:02:35 +0000",
+      "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washingtons 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+      "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 20:17:00 +0000",
       "sentiment": "bull",
       "keyword_score": 1.0,
       "related": [
@@ -5055,20 +5245,21 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
-      "link": "https://www.fool.com/investing/2026/12/18/if-you-had-invested-usd10-000-in-nvidia-stock-20-years-ago-here-s-how-much-you-d-have-today/?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 00:53:01 +0000",
+      "ticker": "TSLA",
+      "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+      "link": "https://247wallst.com/investing/2026/12/19/bill-ackman-owns-30-million-uber-shares-jim-cramer-says-avoid-the-stock-as-waymo-and-tesla-robotaxis-close-in/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 20:07:25 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA"
+        "TSLA",
+        "UBER"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
+          "ticker": "TSLA",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5076,20 +5267,21 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "Nvidia Stocks Recovery Is an Uphill Battle",
-      "link": "https://finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 00:49:00 +0000",
+      "ticker": "GOOGL",
+      "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+      "link": "https://247wallst.com/investing/2026/12/19/bill-ackman-owns-30-million-uber-shares-jim-cramer-says-avoid-the-stock-as-waymo-and-tesla-robotaxis-close-in/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 20:07:25 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "NVDA"
+        "TSLA",
+        "UBER"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
+          "ticker": "GOOGL",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5097,20 +5289,21 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "title": "Tim Cook Calls It A Proud Milestone as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
-      "link": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 00:34:06 +0000",
+      "ticker": "AMZN",
+      "title": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-joined-white-200631297.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 20:06:31 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "AAPL"
+        "AMZN",
+        "INTC"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AAPL",
+          "ticker": "AMZN",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5118,20 +5311,170 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "title": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 00:25:47 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
+      "ticker": "CRWV",
+      "title": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&amp;tlnk=yf-261219-c38w67cc&amp;.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 19:36:44 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
       "related": [
-        "NVDA"
+        "CRWV"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "NVDA",
+          "ticker": "CRWV",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk: Used Model S or X With AI4 Will Ultimately Exceed Their Original Price. Teslas Falling Deliveries Need That",
+      "link": "https://www.tikr.com/blog/musk-used-model-s-or-x-with-ai4-will-ultimately-exceed-their-original-price-teslas-falling-deliveries-need-that?ref=yahoofinance&amp;tlnk=yf-261219-xw7m54ww&amp;.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 19:21:15 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "TSLA"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Rumors Say Sam Might Get Replaced at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+      "link": "https://www.tikr.com/blog/rumors-say-sam-might-get-replaced-at-openai-per-gary-marcus-microsoft-holders-should-brace?ref=yahoofinance&amp;tlnk=yf-261219-wpr9x8wx&amp;.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 19:21:06 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "What Atea (OB:ATEA) Holders Saw Early",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/atea-ob-atea-holders-saw-190711229.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 19:07:11 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "MSFT"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
+      "link": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 19:06:36 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "CRWV"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWV",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 19:00:07 +0000",
+      "sentiment": "bear",
+      "keyword_score": -1.0,
+      "related": [
+        "NVDA",
+        "AMZN",
+        "META",
+        "PLTR"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": -1.0,
+          "direction": "bear",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "500 Million Reasons to Buy Meta Platforms Stock Today",
+      "link": "https://www.barchart.com/story/news/9365947/500-million-reasons-to-buy-meta-platforms-stock-today?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 18:30:04 +0000",
+      "sentiment": "bull",
+      "keyword_score": 1.0,
+      "related": [
+        "META"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "META",
+          "score": 1.0,
+          "direction": "bull",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
+      "link": "https://www.fool.com/investing/2026/12/19/berkshire-hathaway-owns-usd700-million-of-spacex-but-it-s-not-what-you-think/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 17:35:01 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "GOOGL"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "GOOGL",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5140,9 +5483,9 @@
     },
     {
       "ticker": "META",
-      "title": "Meta's AI ambitions circle back to advertising",
-      "link": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy#utm_source=yahoo_finance&amp;utm_medium=partner&amp;utm_campaign=subs-partner-yahoo-finance-media?.tsrc=rss",
-      "date": "Sat, 19 Dec 2026 00:00:06 +0000",
+      "title": "Metas new AI video tool sends a signal to Meta stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/metas-new-ai-video-tool-sends-a-signal-to-meta-stock-investors?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 17:33:00 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -5160,20 +5503,20 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
-      "link": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 23:30:01 +0000",
+      "ticker": "CRWD",
+      "title": "Up 118% in 2026, Is CrowdStrike Stock Still a Good Buy?",
+      "link": "https://www.barchart.com/story/news/9365464/up-118-in-2026-is-crowdstrike-stock-still-a-good-buy?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 17:16:42 +0000",
       "sentiment": "bull",
       "keyword_score": 1.0,
       "related": [
-        "AAPL"
+        "CRWD"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "AAPL",
+          "ticker": "CRWD",
           "score": 1.0,
           "direction": "bull",
           "reason": "关键词规则"
@@ -5181,41 +5524,20 @@
       ]
     },
     {
-      "ticker": "MU",
-      "title": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-marvell-one-ai-232408760.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 23:24:08 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "MU"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MU",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MU",
-      "title": "Wells Fargo's blunt Micron call didn't take long to land",
-      "link": "https://www.thestreet.com/investing/micron-wells-fargo-blunt-call-lands-downgrade?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 23:17:00 +0000",
+      "ticker": "APP",
+      "title": "AppLovin (APP) Makes $1.5 Billion All Cash Offer For An Ad Tech Firm",
+      "link": "https://finance.yahoo.com/media-advertising/articles/applovin-app-makes-1-5-171024364.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 17:10:24 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "MU"
+        "APP"
       ],
       "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "MU",
+          "ticker": "APP",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5223,41 +5545,41 @@
       ]
     },
     {
-      "ticker": "MU",
-      "title": "Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-sinks-q1-231422973.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 23:14:22 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
+      "ticker": "AAPL",
+      "title": "Trump Says Hed Like To Fire Lisa Cook, the Feds Rate-Hike Hawk",
+      "link": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 16:57:30 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "MU"
+        "FED"
       ],
-      "impact": "high",
+      "impact": "low",
       "ai": false,
       "impacts": [
         {
-          "ticker": "MU",
-          "score": -1.0,
-          "direction": "bear",
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
           "reason": "关键词规则"
         }
       ]
     },
     {
-      "ticker": "MU",
-      "title": "Sam Altman Says AI Could Make Lots of Cheap RAM. Micron Owners Should Hope Hes Not Early",
-      "link": "https://www.tikr.com/blog/sam-altman-says-ai-could-make-lots-of-cheap-ram-micron-owners-should-hope-hes-not-early?ref=yahoofinance&amp;tlnk=yf-261218-hcx4fx58&amp;.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 23:06:21 +0000",
+      "ticker": "META",
+      "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 16:07:58 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
-        "MU"
+        "META"
       ],
       "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "MU",
+          "ticker": "META",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5266,15 +5588,15 @@
     },
     {
       "ticker": "GOOGL",
-      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-      "link": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 23:05:01 +0000",
+      "title": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabets AI Potential",
+      "link": "https://www.barchart.com/story/news/9364881/google-stock-has-a-515-target-in-sight-as-investors-begin-to-recognize-alphabets-ai-potential?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 16:00:03 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
         "GOOGL"
       ],
-      "impact": "low",
+      "impact": "medium",
       "ai": false,
       "impacts": [
         {
@@ -5286,52 +5608,74 @@
       ]
     },
     {
-      "ticker": "GOOGL",
-      "title": "Hedge Funds 5 Favorite Stocks Right Now",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 22:37:39 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
+      "ticker": "AAPL",
+      "title": "Apple Is Doing Nothing in AI and Still Led Big Tech This Year. Microsofts Capex Has Some Explaining to Do",
+      "link": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&amp;tlnk=yf-261219-8rfjrhcq&amp;.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 15:20:53 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "GOOGL"
+        "AAPL",
+        "MSFT"
       ],
-      "impact": "low",
+      "impact": "medium",
       "ai": false,
       "impacts": [
         {
-          "ticker": "GOOGL",
-          "score": 1.0,
-          "direction": "bull",
+          "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
           "reason": "关键词规则"
         }
       ]
     },
     {
-      "ticker": "TSLA",
-      "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 22:34:04 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
+      "ticker": "MU",
+      "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
+      "link": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 14:00:00 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
       "related": [
-        "TSLA"
+        "MU"
       ],
       "impact": "high",
       "ai": false,
       "impacts": [
         {
-          "ticker": "TSLA",
-          "score": -1.0,
-          "direction": "bear",
+          "ticker": "MU",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "title": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners GPUs. Thats a Squeeze on CoreWeave and Nebius",
+      "link": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius?ref=yahoofinance&amp;tlnk=yf-261219-54gf7p2w&amp;.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 13:36:25 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "NVDA"
+      ],
+      "impact": "medium",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "CRWV",
+          "score": 0.0,
+          "direction": "neutral",
           "reason": "关键词规则"
         }
       ]
     },
     {
       "ticker": "AAPL",
-      "title": "Apple and 4 More Stocks Get Analyst Attention",
-      "link": "https://finance.yahoo.com/m/9f583491-8878-343c-83e0-9fd9c943e075/apple-and-4-more-stocks-get.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 22:34:00 +0000",
+      "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
+      "link": "https://www.fool.com/investing/2026/12/19/prediction-usd10-000-invested-in-apple-stock-today-will-be-worth-this-much-in-2031/?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 08:20:01 +0000",
       "sentiment": "neutral",
       "keyword_score": 0.0,
       "related": [
@@ -5342,6 +5686,48 @@
       "impacts": [
         {
           "ticker": "AAPL",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "APP",
+      "title": "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside",
+      "link": "https://www.tikr.com/blog/applovin-has-stung-shareholders-for-a-year-why-evercore-isi-sees-22-upside?ref=yahoofinance&amp;tlnk=yf-261219-h2mm5rw9&amp;.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 07:15:09 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "APP"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "APP",
+          "score": 0.0,
+          "direction": "neutral",
+          "reason": "关键词规则"
+        }
+      ]
+    },
+    {
+      "ticker": "AXON",
+      "title": "Axon (AXON) Stock May Be 9% Undervalued Despite Oakland Drone Vote",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/axon-axon-stock-may-9-060854379.html?.tsrc=rss",
+      "date": "Sat, 19 Dec 2026 06:08:54 +0000",
+      "sentiment": "neutral",
+      "keyword_score": 0.0,
+      "related": [
+        "AXON"
+      ],
+      "impact": "low",
+      "ai": false,
+      "impacts": [
+        {
+          "ticker": "AXON",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5365,50 +5751,6 @@
           "ticker": "CRWD",
           "score": 1.0,
           "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
-      "link": "https://finance.yahoo.com/m/6ea805cd-87e6-399c-9bda-7e59b73aa338/berkshire-is-losing-on-its.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 22:24:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "GOOGL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "GOOGL",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Todays Market",
-      "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 22:14:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "NVDA",
-        "TSLA",
-        "MU"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "score": 0.0,
-          "direction": "neutral",
           "reason": "关键词规则"
         }
       ]
@@ -5458,28 +5800,6 @@
       ]
     },
     {
-      "ticker": "MSFT",
-      "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
-      "link": "https://finance.yahoo.com/technology/articles/b2b-enterprise-industrial-wearables-market-215000326.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 21:50:00 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "MSFT",
-        "GOOGL"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
       "ticker": "AXON",
       "title": "North America Riot Control Equipment Market Forecast to Grow from $1.20 Billion (2025) to $1.85 Billion by 2035, Profiling Axon, Safariland, Combined Systems & 6 Other Key Players",
       "link": "https://finance.yahoo.com/markets/articles/north-america-riot-control-equipment-214300090.html?.tsrc=rss",
@@ -5494,27 +5814,6 @@
       "impacts": [
         {
           "ticker": "AXON",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "Renting GPUs Now Means Paying as Much as 40% or 50% Upfront. Thats Bad News for CoreWeave",
-      "link": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&amp;tlnk=yf-261218-8j55hqmm&amp;.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 21:36:39 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "CRWV"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
           "score": 0.0,
           "direction": "neutral",
           "reason": "关键词规则"
@@ -5543,69 +5842,6 @@
       ]
     },
     {
-      "ticker": "MSFT",
-      "title": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
-      "link": "https://finance.yahoo.com/technology/ai/articles/4k-uhd-ai-powered-webcam-212800055.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 21:28:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "title": "Why Wall Street Analysts Still Cant Get Enough of CrowdStrike Stock",
-      "link": "https://www.barchart.com/story/news/9356352/why-wall-street-analysts-still-cant-get-enough-of-crowdstrike-stock?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 21:27:12 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "SPX"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWD",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
-      "link": "https://finance.yahoo.com/m/3a2ee229-c268-38fb-ae7e-cec688b138bf/microsoft-stock-named-top.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 21:08:41 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
       "ticker": "APP",
       "title": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing Encouraging Signs of Life",
       "link": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life?ref=yahoofinance&amp;tlnk=yf-261218-rmg23w9j&amp;.tsrc=rss",
@@ -5625,238 +5861,6 @@
           "reason": "关键词规则"
         }
       ]
-    },
-    {
-      "ticker": "META",
-      "title": "Where Is the Money? Meta and Microsoft Need More Cash to Fund the AI Buildout",
-      "link": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&amp;tlnk=yf-261218-x5mw24x4&amp;.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 20:43:11 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "MSFT",
-        "META"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Meta (META) Stock Looks Cheap Based On Future Cash Flow",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-cheap-200727614.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 20:07:27 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "META"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "META",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Own Amazon? Its Anthropic Profit Isn't Cash",
-      "link": "https://www.trefis.com/stock/amzn/articles/636861/own-amazon-its-anthropic-profit-isn-t-cash/2026-12-18?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 19:21:34 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "AMZN"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "CoreWeave (CRWV) Secures $4.3 Billion Investment Grade Loan",
-      "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-secures-4-3-191013037.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 19:10:13 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "CRWV"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027",
-      "link": "https://wwd.com/sourcing-journal/industry-news/ai-agents-will-hand-the-power-back-to-bargain-hunters-1239505917/?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 19:07:32 +0000",
-      "sentiment": "bull",
-      "keyword_score": 1.0,
-      "related": [
-        "AMZN"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 1.0,
-          "direction": "bull",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
-      "link": "https://finance.yahoo.com/technology/articles/amazon-taps-rival-zipline-drone-185901083.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 18:59:01 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "AMZN"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-warns-5-000-jobs-182632453.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 18:26:32 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "AMZN"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "Opinion: I Could See CoreWeave Defaulting, and Nebius and IREN Too, per Ed Elson. Shareholders Rank Last",
-      "link": "https://www.tikr.com/blog/opinion-i-could-see-coreweave-defaulting-and-nebius-and-iren-too-per-ed-elson-shareholders-rank-last?ref=yahoofinance&amp;tlnk=yf-261218-ch5vx8rp&amp;.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 18:05:22 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "CRWV"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html?.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 15:22:03 +0000",
-      "sentiment": "bear",
-      "keyword_score": -1.0,
-      "related": [
-        "NVDA"
-      ],
-      "impact": "medium",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "CRWV",
-          "score": -1.0,
-          "direction": "bear",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "APP",
-      "title": "AppLovin Is Still Down for the Year: Why Needham Sees 22% Upside After the Criteo Bid",
-      "link": "https://www.tikr.com/blog/applovin-is-still-down-for-the-year-why-needham-sees-22-upside-after-the-criteo-bid?ref=yahoofinance&amp;tlnk=yf-261218-6q84jm26&amp;.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 13:51:15 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "APP"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "APP",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
-    },
-    {
-      "ticker": "APP",
-      "title": "AppLovin's $1.5 Billion Bet on Criteo Could Reshape Its Advertising Business",
-      "link": "https://www.marketbeat.com/articles/applovins-15-billion-bet-on-criteo-could-reshape-its-advertising-business/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
-      "date": "Fri, 18 Dec 2026 12:35:00 +0000",
-      "sentiment": "neutral",
-      "keyword_score": 0.0,
-      "related": [
-        "APP"
-      ],
-      "impact": "low",
-      "ai": false,
-      "impacts": [
-        {
-          "ticker": "APP",
-          "score": 0.0,
-          "direction": "neutral",
-          "reason": "关键词规则"
-        }
-      ]
     }
   ],
   "earnings_upcoming": [
@@ -5867,7 +5871,7 @@
       "period": "Q2 FY2027",
       "confidence": "confirmed",
       "note": "AI芯片霸主，财报对纳指影响最大",
-      "days_left": -115,
+      "days_left": -116,
       "soon": false
     },
     {
@@ -5877,7 +5881,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "云业务增速 + AI搜索竞争",
-      "days_left": -53,
+      "days_left": -54,
       "soon": false
     },
     {
@@ -5887,7 +5891,7 @@
       "period": "Q3 2026",
       "confidence": "confirmed",
       "note": "PE 300+，财报是生死局",
-      "days_left": -52,
+      "days_left": -53,
       "soon": false
     },
     {
@@ -5897,7 +5901,7 @@
       "period": "Q3 FY2027",
       "confidence": "estimated",
       "note": "云+AI收入是关键",
-      "days_left": -52,
+      "days_left": -53,
       "soon": false
     },
     {
@@ -5907,7 +5911,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "广告 + AI资本开支指引",
-      "days_left": -52,
+      "days_left": -53,
       "soon": false
     },
     {
@@ -5917,7 +5921,7 @@
       "period": "Q4 FY2026",
       "confidence": "estimated",
       "note": "iPhone销量 + 服务收入",
-      "days_left": -51,
+      "days_left": -52,
       "soon": false
     },
     {
@@ -5927,7 +5931,7 @@
       "period": "Q3 2026",
       "confidence": "estimated",
       "note": "AWS增速 + 零售利润率",
-      "days_left": -51,
+      "days_left": -52,
       "soon": false
     }
   ],
